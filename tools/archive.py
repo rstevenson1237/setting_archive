@@ -6,8 +6,9 @@ tools it names, in its own folder under the output, and an index linking them.
     python3 tools/archive.py import <slug> --ref <setting_builder ref> [--builder REF --title T --tagline L]
 
 `build` with slugs rebuilds only those, into an existing output, and redraws the index.
-`import` copies a setting's setting/, BRIEF.md and GENRE.md out of setting_builder's history
-into settings/<slug>/, so it no longer follows that repo. setting_builder is cloned into
+`import` copies a setting's setting/, BRIEF.md and GENRE.md, and the campaign/ rules and class/
+playbooks it was played with, out of setting_builder's history into settings/<slug>/, so it no
+longer follows that repo. A setting folder without campaign/ or class/ shows its builder's. setting_builder is cloned into
 .builders/ unless --builder-repo names a clone. Standard library only; Python 3.11+.
 """
 from __future__ import annotations
@@ -26,7 +27,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "settings.toml"
 BUILDER_URL = "https://github.com/rstevenson1237/setting_builder.git"
-CONTENT = ("setting", "BRIEF.md", "GENRE.md")
+CONTENT = ("setting", "BRIEF.md", "GENRE.md", "campaign", "class")
+
+
+def present(repo: Path, commit: str) -> list[str]:
+    """The CONTENT paths setting_builder holds at a commit."""
+    names = git(repo, "ls-tree", "--name-only", commit).splitlines()
+    return [name for name in CONTENT if name in names]
+
+
+def replace(work: Path, name: str) -> None:
+    if (work / name).is_dir():
+        shutil.rmtree(work / name)
+    elif (work / name).exists():
+        (work / name).unlink()
 
 
 def git(repo: Path, *args: str, capture: bool = True) -> str:
@@ -68,18 +82,18 @@ def build_one(repo: Path, s: dict, out: Path, pdf: bool) -> dict:
         work = Path(tmp) / "builder"
         git(repo, "worktree", "add", "--quiet", "--detach", str(work), tools)
         try:
-            for name in CONTENT:
-                if (work / name).is_dir():
-                    shutil.rmtree(work / name)
-                elif (work / name).exists():
-                    (work / name).unlink()
             if content:
-                archive = subprocess.run(["git", "-C", str(repo), "archive", content, *CONTENT],
+                names = present(repo, content)
+                for name in names:
+                    replace(work, name)
+                archive = subprocess.run(["git", "-C", str(repo), "archive", content, *names],
                                          check=True, stdout=subprocess.PIPE).stdout
                 subprocess.run(["tar", "x", "-C", str(work)], input=archive, check=True)
             else:
                 source = ROOT / "settings" / s["slug"]
                 for name in CONTENT:
+                    if (source / name).exists():
+                        replace(work, name)
                     if (source / name).is_dir():
                         shutil.copytree(source / name, work / name)
                     elif (source / name).exists():
@@ -181,7 +195,7 @@ def cmd_import(args) -> int:
     if dest.exists():
         shutil.rmtree(dest)
     dest.mkdir(parents=True)
-    archive = subprocess.run(["git", "-C", str(repo), "archive", commit, *CONTENT],
+    archive = subprocess.run(["git", "-C", str(repo), "archive", commit, *present(repo, commit)],
                              check=True, stdout=subprocess.PIPE).stdout
     subprocess.run(["tar", "x", "-C", str(dest)], input=archive, check=True)
     text = MANIFEST.read_text(encoding="utf-8")
