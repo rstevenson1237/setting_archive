@@ -25,7 +25,7 @@ Places:
 - M.14 - At the head of the bugbears' stair: a bell on a rope beside a plastered door, soot handprints thick round its edge.
 
 Tables:
-Danger, 6 noticing to 1 acting
+d6 Danger
 6. Chanting drifts along the halls, then stops.
 5. Fresh black candle stubs lie on the stair-hall floor (M.1).
 4. Incense thickens the air; the next Listen is at Disadvantage.

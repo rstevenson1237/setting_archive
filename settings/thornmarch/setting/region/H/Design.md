@@ -3,7 +3,7 @@
 The Rokmok's warren of gutted makers' halls at the head of the west wall, with pens, a feast hall and a still.
 
 ```kdl
-Design H.a xyz="0,0,0" corridors=few runs=short course=straight style=built height=12 who="The Rokmok, Orc" locations="H.1, H.2, H.3, H.4, H.5, H.6" seed=1 hull="poly -100,80 90,80 90,-70 -100,-70"
+Design H.a xyz="0,0,0" corridors=few runs=short course=straight style=built height=14 who="The Rokmok, Orc" locations="H.1, H.2, H.3, H.4, H.5, H.6" seed=1 hull="poly -100,80 90,80 90,-70 -100,-70" approved="2026-12-24"
 Room H.1 width=40 length=30
 Room H.2 width=80 length=40
 Room H.3 width=10 length=60 shape=hall

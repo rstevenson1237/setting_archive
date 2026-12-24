@@ -17,7 +17,7 @@ Places:
 - I.5 - Beyond the armoury, sacks stencilled with a red hand in rows, swept aisles between.
 
 Tables:
-Danger, 6 noticing to 1 acting
+d6 Danger
 6. A horn call sounds twice from the gate (I.1).
 5. Boots stamp in step in the drill court (I.2).
 4. The watch smothers a lit torch with a sand scoop; the party's light is out or shuttered.

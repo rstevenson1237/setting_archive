@@ -3,7 +3,7 @@
 The Zhakuk's hold on the west wall above the kobolds, with the Wolves they keep in a kennel.
 
 ```kdl
-Design G.a xyz="0,0,0" corridors=few runs=short course=winding style=natural height=10 who="The Zhakuk, Goblin" locations="G.1, G.2, G.3, G.4, G.5, G.6" seed=1 hull="poly -110,100 90,100 90,-100 -110,-100"
+Design G.a xyz="0,0,0" corridors=few runs=short course=winding style=natural height=25 who="The Zhakuk, Goblin" locations="G.1, G.2, G.3, G.4, G.5, G.6" seed=1 hull="poly -110,100 90,100 90,-100 -110,-100" approved="2026-12-24"
 Room G.1 width=40 length=20 shape=cave
 Room G.2 width=90 length=90 shape=cave
 Room G.3 width=20 length=60 shape=cave

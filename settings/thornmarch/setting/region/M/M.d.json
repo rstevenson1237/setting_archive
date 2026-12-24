@@ -1,18 +1,9 @@
 {
- "cols": 28,
- "rows": 42,
- "gen": {
-  "rooms": 1,
-  "minSize": 3,
-  "maxSize": 8,
-  "caves": 0,
-  "round": 0,
-  "loops": 0,
-  "doors": 0,
-  "corridorWidth": 1,
-  "spacing": 2,
-  "entrance": false
- },
+ "id": "M-d",
+ "version": 2,
+ "seed": 52,
+ "cols": 64,
+ "rows": 32,
  "grid": {
   "show": true,
   "size": 2,
@@ -20,137 +11,197 @@
   "clip": "floor"
  },
  "style": {
-  "hatch": "band",
-  "band": 0.9,
-  "wall": 1
+  "hatch": "full",
+  "wall": 2.5
  },
  "scale": {
   "perCell": 5,
   "unit": "ft"
  },
- "numbers": true,
+ "numbers": false,
  "scaleBar": true,
  "compass": false,
- "id": "M-d",
- "version": 1,
- "seed": 1,
+ "furniture": {
+  "place": "outside"
+ },
  "rooms": [
   {
    "id": "M-10",
    "shape": "rect",
-   "x": 12,
-   "y": 34,
+   "x": 34,
+   "y": 2,
    "w": 4,
    "h": 2,
+   "number": false,
+   "origin": "plan",
    "label": "M.10",
-   "number": 10,
-   "origin": "tables"
+   "exits": [
+    {
+     "kind": "stairs-down",
+     "side": "n",
+     "text": "Down to M.9"
+    }
+   ]
   },
   {
    "id": "M-11",
    "shape": "rect",
-   "x": 6,
-   "y": 15,
+   "x": 38,
+   "y": 8,
    "w": 16,
    "h": 16,
-   "label": "M.11",
-   "number": 11,
-   "origin": "tables"
+   "number": false,
+   "origin": "plan",
+   "label": "M.11"
   },
   {
    "id": "M-12",
    "shape": "rect",
-   "x": 11,
-   "y": 6,
+   "x": 18,
+   "y": 14,
    "w": 6,
    "h": 6,
-   "label": "M.12",
-   "number": 12,
-   "origin": "tables"
+   "number": false,
+   "origin": "plan",
+   "label": "M.12"
   }
  ],
  "corridors": [
   {
+   "id": "r1",
    "from": {
     "room": "M-10",
-    "side": "s"
-   },
-   "to": {
-    "at": [
-     14,
-     40
-    ],
-    "exit": {
-     "text": "To M.5"
-    }
-   },
-   "width": 2,
-   "doors": [
-    null,
-    null
-   ],
-   "origin": "tables"
-  },
-  {
-   "from": {
-    "room": "M-10",
-    "side": "e"
-   },
-   "to": {
-    "at": [
-     20,
-     35
-    ],
-    "exit": {
-     "text": "Down to M.9"
-    }
-   },
-   "width": 2,
-   "doors": [
-    "door",
-    null
-   ],
-   "origin": "tables"
-  },
-  {
-   "from": {
-    "room": "M-10",
-    "side": "n"
+    "port": [
+     37.0,
+     4.0
+    ]
    },
    "to": {
     "room": "M-11",
-    "side": "s"
+    "port": [
+     38.0,
+     9.0
+    ]
    },
-   "width": 2,
-   "origin": "tables",
+   "via": [
+    37.0,
+    5.0,
+    37.0,
+    9.0
+   ],
+   "width": 2.0,
+   "origin": "plan",
    "doors": [
     "locked",
     "portcullis"
    ]
   },
   {
+   "id": "r2",
    "from": {
     "room": "M-11",
-    "side": "n"
+    "port": [
+     38.0,
+     15.0
+    ]
    },
    "to": {
     "room": "M-12",
-    "side": "s"
+    "port": [
+     24.0,
+     15.0
+    ]
    },
-   "width": 2,
-   "origin": "tables",
+   "via": [
+    37.0,
+    15.0,
+    25.0,
+    15.0
+   ],
+   "width": 2.0,
+   "origin": "plan",
    "doors": [
     "locked",
     "door"
    ]
+  },
+  {
+   "id": "r3",
+   "from": {
+    "room": "M-10",
+    "port": [
+     34.0,
+     3.0
+    ]
+   },
+   "to": {
+    "at": [
+     19.0,
+     2.0
+    ],
+    "exit": {
+     "text": "To M.5"
+    }
+   },
+   "via": [
+    33.0,
+    3.0,
+    19.0,
+    3.0
+   ],
+   "width": 2.0,
+   "origin": "plan",
+   "doors": [
+    "arch",
+    null
+   ]
   }
  ],
+ "connections": [],
  "overlay": {
   "labels": [],
-  "symbols": []
+  "symbols": [
+   {
+    "kind": "altar",
+    "x": 46.0,
+    "y": 16.0,
+    "origin": "tables"
+   },
+   {
+    "kind": "chest",
+    "x": 51.44,
+    "y": 21.44,
+    "origin": "tables"
+   },
+   {
+    "kind": "trap",
+    "x": 23.04,
+    "y": 17.0,
+    "origin": "tables"
+   },
+   {
+    "kind": "chest",
+    "x": 18.96,
+    "y": 19.04,
+    "origin": "tables"
+   },
+   {
+    "kind": "chest",
+    "x": 18.96,
+    "y": 17.0,
+    "origin": "tables"
+   }
+  ]
  },
- "furniture": {
-  "place": "auto"
- },
- "connections": []
+ "bounds": [
+  2.0,
+  2.0,
+  62.0,
+  2.0,
+  62.0,
+  30.0,
+  2.0,
+  30.0
+ ],
+ "legend": true
 }

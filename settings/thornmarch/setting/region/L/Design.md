@@ -3,7 +3,7 @@
 A maze of makers' passages in the cliff's foot at the ravine's head, the way up to the shrine running out of its far end.
 
 ```kdl
-Design L.a xyz="0,0,0" corridors=few runs=short course=winding style=built height=10 who="Tanglehorn the Keeper" locations="L.1, L.2, L.3, L.4, L.5" seed=4 hull="poly -100,40 70,40 70,-90 -100,-90"
+Design L.a xyz="0,0,0" corridors=few runs=short course=winding style=built height=25 who="Tanglehorn the Keeper" locations="L.1, L.2, L.3, L.4, L.5" seed=4 hull="poly -100,40 70,40 70,-90 -100,-90" approved="2026-12-24"
 Room L.1 width=20 length=20
 Room L.2 width=40 length=40
 Room L.3 width=50 length=50 shape=round

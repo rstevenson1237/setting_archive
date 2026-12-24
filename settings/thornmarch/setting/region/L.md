@@ -16,7 +16,7 @@ Places:
 - L.4 - Packs, bones and bright scraps heaped along both walls, a broad trampled path through the dust leading to the lair.
 
 Tables:
-Danger, 6 noticing to 1 acting
+d6 Danger
 6. A bellow comes from every side at once.
 5. Fresh gouges at shoulder height scar the wall.
 4. The floor sounds hollow in the passage ahead (L.2).

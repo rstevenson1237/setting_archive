@@ -16,7 +16,7 @@ Places:
 - K.4 - Behind a plaster wall in the leader's cave, cracked at a seam that rings hollow: ninety narrow steps turning twice, climbing 120 feet to the shrine (M.14), with a niche at the first turn.
 
 Tables:
-Danger, 6 noticing to 1 acting
+d6 Danger
 6. The hide screen at the den mouth (K.1) stirs and falls still.
 5. Fresh drag marks cross the silt toward the tithe store (K.2).
 4. The silt shifts underfoot; the party's tracks show to whoever follows.

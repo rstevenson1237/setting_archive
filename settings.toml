@@ -18,16 +18,13 @@ content = "main"
 slug = "buried-city"
 title = "The Buried City"
 tagline = "A city under the dunes, and under it a pyramid that goes down to a demon"
-# main before the map configuration moved the brief into setting/ (setting_builder PR 154)
-builder = "5b7e422"
+builder = "main"
 
 [[setting]]
 slug = "thornmarch"
 title = "Thornmarch"
 tagline = "Where the realm's road ends and the ravine begins"
-# Today's tools draw a dungeon from its block design, which Thornmarch predates, so they
-# show none of its region maps. The tools it was written with still do.
-builder = "6a9b3f8"
+builder = "main"
 
 [[setting]]
 slug = "greywatch"

@@ -16,7 +16,7 @@ Places:
 - F.4 - A dead end through the burrows' south door, crates stacked to the roof and shelves cut in the earth.
 
 Tables:
-Danger, 6 noticing to 1 acting
+d6 Danger
 6. A faint rattling carries from the passage (F.1).
 5. A kobold hurries from F.3 to relieve the sentries at F.1.
 4. Wire clinks overhead, and a trap resets in the pit run (F.2).

@@ -2,7 +2,7 @@
 
 ```kdl
 Connection C.1 to="C.2" type="Open" { Hazard type="Pit" damage="Lethal" test="Constitution" tests=1 wound="Crushing" { Secret trigger="step on blue" tell="tiles sit lower" knows="the tomb robbers" } }
-Connection C.1 to="A.1" type="Archway" bearing="north-west" distance="57 feet" climb=15
+Connection C.1 to="A.1" type="Archway" bearing="west-north-west" distance="87 feet" climb=15
 Connection C.2 to="C.1" type="Open"
 Connection C.2 to="C.3" type="Archway"
 Connection C.2 to="C.4" type="Open"
