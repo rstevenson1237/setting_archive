@@ -18,6 +18,7 @@ built by `.github/workflows/pages.yml` on every push to `main`, weekly, and on d
     python3 tools/archive.py build                  # every setting, into _site/
     python3 tools/archive.py build thornmarch       # one setting, into an existing _site/
     python3 tools/archive.py build --pdf            # with each setting's PDF (needs WeasyPrint)
+    python3 tools/archive.py build thornmarch --builder main --check   # try a setting on other tools
 
 It clones setting_builder into `.builders/` (or `--builder-repo <clone>`), builds each setting
 in a worktree of its `builder` ref with its content laid over the top, and writes which
