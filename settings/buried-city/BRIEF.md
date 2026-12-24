@@ -95,7 +95,7 @@ maps {
 // -- This setting --------------------------------------------------------------
 
 setting {
-  origin A
+  origin Sands
   sheet Sands square="25 yards" extent="1200 by 1200 yards" regions="A" ground=sand
   sheet Lake square="20 yards" extent="1000 by 1000 yards" regions="B" ground=rock
   test walks=3 "The Lost City in play, not in text, built fresh by the framework and transcribed from nothing: a party caught in a sandstorm takes cover in a buried ruin, survives its first days on what it can find, and goes down through a pyramid that gets larger for five levels, passes factions to bargain with, and reaches a lake city of dreamers, then goes deeper still, narrowing, toward the thing that corrupted a people. Every location type, procedure kind and registry the framework has is used at least once."

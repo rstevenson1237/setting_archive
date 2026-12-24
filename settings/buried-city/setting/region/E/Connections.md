@@ -24,7 +24,7 @@ Connection E.6 to="E.3" type="Iron"
 Connection E.7 to="E.4" type="Open"
 Connection E.8 to="E.5" type="Open"
 Connection E.9 to="E.2" type="Archway"
-Connection E.9 to="F.1" type="Open" climb=-24 { Hazard type="Pit" damage="Lethal" test="Constitution" wound="Piercing" { Secret trigger="the stair's top step" tell="a hairline seam" knows="the Royal Guard" } }
+Connection E.9 to="F.1" type="Open" climb=-24 { Hazard type="Pit" damage="Lethal" test="Constitution" tests=3 wound="Piercing" { Secret trigger="the stair's top step" tell="a hairline seam" knows="the Royal Guard" } }
 Connection E.10 to="E.3" type="Open"
 Connection E.11 to="E.4" type="Wooden"
 Connection E.12 to="E.5" type="Wooden"

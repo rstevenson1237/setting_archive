@@ -126,7 +126,7 @@ def write_index(out: Path, repo: Path) -> None:
         (fonts / font).write_bytes(data)
     items = []
     for s in settings():
-        if not (out / s["slug"] / "index.html").exists():
+        if not (out / s["slug"] / "archive.json").exists():
             continue
         made = json.loads((out / s["slug"] / "archive.json").read_text(encoding="utf-8"))
         items.append(f"""  <li>

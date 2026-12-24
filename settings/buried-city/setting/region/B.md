@@ -23,7 +23,7 @@ Places:
 - B.10 - A passage climbing behind the granary wall to a barred door and a black stair, opened by pressing the carved face; two giant centipedes.
 
 Tables:
-d6 Dressing and Challenges
+d6 Encounter
 1. Drums across the lake, and singing from behind painted doors.
 2. A hum from the quays, lamps floating out from the shore.
 3. Glowing haze drifting from the beds toward the quarters.
