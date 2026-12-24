@@ -1,29 +1,6 @@
 # Brief
 
-This build's design requests: every count, mix and rate it is built to, and what this one
-setting should hold. Templates and schemas set none of their own.
-It never overrides a schema's rules or `STYLE.md`.
-
-- `files`, `safe`, `wild` and `dangerous` hold the framework's levers at reasonable
-  defaults. Change a value to customise it.
-- `setting` holds this setting's outline and what it asks of the setting files.
-- `region` holds one region each, in gazetteer order: its rating, die, location count and
-  outline, and any target of its own.
-
-A share is `"N%"`, at least that share of entries rounded down to whole entries, or `"<=N%"`,
-at most; a count is `N`, a range `"N-M"`, or `"N+"`, at least. A region's target replaces the
-rating's only for the values it names. A quoted line is prose, read by the
-step that writes what it names. A `target` is measured by `tools/metrics.py`; a `rate` is
-how many entries each location of a type holds in a table file; `words` is how long each
-field of a region's brief runs, or each item of a list field and each row of a table.
-An `architecture` or `construction` line in `setting` is how its SAFE or DANGEROUS regions are
-built, so a region states only where it differs.
-
-The maps are asked for here. `setting` holds a `sheet` per terrain map: its name, `square`
-(a distance), `extent` (`"W by H unit"`) and `regions`, the codes it holds; a DANGEROUS region
-is on none. A region on a sheet may hold one `ground` line, a terrain its area must have, then
-prose the writing reads and the solver does not, and `place` lines: another region on a sheet
-with it, a compass direction, and a distance or `"N-M unit"` from that region's way in.
+This setting's design requests. `templates/setting/Brief.md` says what each line holds and takes.
 
 ```kdl
 // -- Framework levers ----------------------------------------------------------
@@ -77,9 +54,6 @@ dangerous {
 // -- This setting --------------------------------------------------------------
 
 setting {
-  sheet Frontier square="200 yards" extent="14 by 15 miles" regions="A B C D E"
-  sheet Ravine square="10 yards" extent="240 by 540 yards" regions="E"
-  sheet Keep square="10 feet" extent="220 by 180 yards" regions="A"
   test "Keep on the Borderlands in play, not in text, built fresh by the framework and transcribed from nothing: a party outfits at a safe keep, walks half a day to a ravine of lairs, picks which to try, retreats to heal and sell, and comes back. The lairs hate one another and can be played against one another, and all of them pay a shrine at the ravine's head. Every location type, procedure kind and registry the framework has is used at least once."
   outline "One frontier, crossed in a day: a keep at the end of the road from the realm; between it and the hills a wood, a mere and the road itself; in the hills a ravine whose walls hold six tribes' lairs and a maze, and above the maze a shrine."
   pressure "Chaos is gathering in the ravine. Tribes that fought one another for years now pay the shrine's priests, and the road is where the keep first feels it: wagons lost, patrols back short. Nobody at the keep knows how many raiders there are or who commands them. The priests have two agents inside the keep."

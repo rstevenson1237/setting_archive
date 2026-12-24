@@ -15,11 +15,11 @@
   "perCell": 5,
   "unit": "ft"
  },
- "numbers": true,
+ "numbers": false,
  "scaleBar": true,
  "compass": true,
  "furniture": {
-  "place": "auto"
+  "place": "outside"
  },
  "roads": [
   {
@@ -89,7 +89,6 @@
    "w": 8.0,
    "h": 4.0,
    "label": "A.3",
-   "number": 3,
    "origin": "tables"
   },
   {
@@ -101,7 +100,6 @@
    "w": 6.0,
    "h": 4.0,
    "label": "A.4",
-   "number": 4,
    "origin": "tables"
   },
   {
@@ -113,7 +111,6 @@
    "w": 6.0,
    "h": 2.4,
    "label": "A.5",
-   "number": 5,
    "origin": "tables"
   },
   {
@@ -125,7 +122,6 @@
    "w": 5.0,
    "h": 4.0,
    "label": "A.6",
-   "number": 6,
    "origin": "tables"
   },
   {
@@ -137,7 +133,6 @@
    "w": 3.0,
    "h": 2.4,
    "label": "A.7",
-   "number": 7,
    "origin": "tables"
   },
   {
@@ -149,7 +144,6 @@
    "w": 8.0,
    "h": 4.0,
    "label": "A.9",
-   "number": 9,
    "origin": "tables"
   },
   {
@@ -161,7 +155,6 @@
    "w": 10.0,
    "h": 5.0,
    "label": "A.10",
-   "number": 10,
    "origin": "tables"
   },
   {
@@ -173,7 +166,6 @@
    "w": 12.0,
    "h": 5.0,
    "label": "A.11",
-   "number": 11,
    "origin": "tables"
   }
  ],
@@ -221,6 +213,11 @@
    3.0,
    3.0
   ],
-  "scale": 0.5
+  "scale": 0.5,
+  "layers": {
+   "rivers": false,
+   "roads": false,
+   "contours": false
+  }
  }
 }

@@ -1,0 +1,414 @@
+{
+ "id": "J-a",
+ "version": 2,
+ "seed": 1,
+ "cols": 44,
+ "rows": 44,
+ "grid": {
+  "show": true,
+  "size": 2,
+  "sub": true,
+  "clip": "floor"
+ },
+ "style": {
+  "hatch": "none",
+  "wall": 1.5,
+  "rock": "solid",
+  "numbers": "plain",
+  "doors": "bar",
+  "palette": {
+   "rock": "#a9824c",
+   "floor": "#f6ecd6",
+   "ink": "#3a2a18",
+   "grid": "#c9b48c",
+   "wall": "#3a2a18"
+  }
+ },
+ "scale": {
+  "perCell": 5,
+  "unit": "ft"
+ },
+ "numbers": false,
+ "scaleBar": true,
+ "compass": false,
+ "furniture": {
+  "place": "outside"
+ },
+ "rooms": [
+  {
+   "id": "J-1",
+   "shape": "rect",
+   "x": 32,
+   "y": 28,
+   "w": 2,
+   "h": 4,
+   "number": false,
+   "origin": "plan",
+   "label": "J.1",
+   "exits": [
+    {
+     "kind": "stairs-up",
+     "side": "n",
+     "text": "Up to I.9"
+    }
+   ]
+  },
+  {
+   "id": "J-2",
+   "shape": "rect",
+   "x": 22,
+   "y": 24,
+   "w": 10,
+   "h": 10,
+   "number": false,
+   "origin": "plan",
+   "label": "J.2"
+  },
+  {
+   "id": "J-3",
+   "shape": "rect",
+   "x": 26,
+   "y": 14,
+   "w": 8,
+   "h": 10,
+   "number": false,
+   "origin": "plan",
+   "label": "J.3"
+  },
+  {
+   "id": "J-4",
+   "shape": "rect",
+   "x": 14,
+   "y": 26,
+   "w": 8,
+   "h": 10,
+   "number": false,
+   "origin": "plan",
+   "label": "J.4"
+  },
+  {
+   "id": "J-5",
+   "shape": "rect",
+   "x": 16,
+   "y": 16,
+   "w": 10,
+   "h": 8,
+   "number": false,
+   "origin": "plan",
+   "label": "J.5"
+  },
+  {
+   "id": "J-6",
+   "shape": "rect",
+   "x": 28,
+   "y": 6,
+   "w": 8,
+   "h": 8,
+   "number": false,
+   "origin": "plan",
+   "label": "J.6",
+   "exits": [
+    {
+     "kind": "stairs-down",
+     "side": "e",
+     "text": "Down to K.1"
+    }
+   ]
+  },
+  {
+   "id": "J-7",
+   "shape": "rect",
+   "x": 8,
+   "y": 18,
+   "w": 8,
+   "h": 8,
+   "number": false,
+   "origin": "plan",
+   "label": "J.7"
+  },
+  {
+   "id": "J-8",
+   "shape": "rect",
+   "x": 34,
+   "y": 18,
+   "w": 2,
+   "h": 10,
+   "number": false,
+   "origin": "plan",
+   "label": "J.8"
+  },
+  {
+   "id": "J-9",
+   "shape": "rect",
+   "x": 6,
+   "y": 28,
+   "w": 8,
+   "h": 8,
+   "number": false,
+   "origin": "plan",
+   "label": "J.9"
+  }
+ ],
+ "corridors": [
+  {
+   "id": "r8",
+   "from": {
+    "room": "J-1",
+    "port": [
+     33.0,
+     28.0
+    ]
+   },
+   "to": {
+    "room": "J-8",
+    "port": [
+     34.0,
+     27.0
+    ]
+   },
+   "via": [
+    33.0,
+    27.0
+   ],
+   "width": 2.0,
+   "origin": "plan",
+   "doors": [
+    "door",
+    "door"
+   ]
+  },
+  {
+   "id": "r11",
+   "from": {
+    "room": "J-5",
+    "port": [
+     25.0,
+     16.0
+    ]
+   },
+   "to": {
+    "room": "J-6",
+    "port": [
+     28.0,
+     13.0
+    ]
+   },
+   "via": [
+    25.0,
+    15.0,
+    25.0,
+    13.0,
+    27.0,
+    13.0
+   ],
+   "width": 2.0,
+   "origin": "plan",
+   "doors": [
+    "locked",
+    "portcullis"
+   ]
+  },
+  {
+   "id": "r13",
+   "from": {
+    "room": "J-2",
+    "port": [
+     22.0,
+     25.0
+    ]
+   },
+   "to": {
+    "room": "J-7",
+    "port": [
+     16.0,
+     25.0
+    ]
+   },
+   "via": [
+    21.0,
+    25.0,
+    17.0,
+    25.0
+   ],
+   "width": 2.0,
+   "origin": "plan",
+   "doors": [
+    "door",
+    "door"
+   ]
+  },
+  {
+   "id": "r14",
+   "from": {
+    "room": "J-5",
+    "port": [
+     17.0,
+     16.0
+    ]
+   },
+   "to": {
+    "room": "J-9",
+    "port": [
+     6.0,
+     29.0
+    ]
+   },
+   "via": [
+    17.0,
+    15.0,
+    7.0,
+    15.0,
+    5.0,
+    17.0,
+    5.0,
+    29.0
+   ],
+   "width": 2.0,
+   "origin": "plan",
+   "doors": [
+    "door",
+    "door"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "a": "J-1",
+   "b": "J-2",
+   "at": [
+    32,
+    30.0
+   ],
+   "kind": "locked",
+   "origin": "plan"
+  },
+  {
+   "a": "J-2",
+   "b": "J-3",
+   "at": [
+    29.0,
+    24
+   ],
+   "kind": "door",
+   "origin": "plan"
+  },
+  {
+   "a": "J-2",
+   "b": "J-4",
+   "at": [
+    22,
+    30.0
+   ],
+   "kind": "door",
+   "origin": "plan"
+  },
+  {
+   "a": "J-2",
+   "b": "J-5",
+   "at": [
+    24.0,
+    24
+   ],
+   "kind": "arch",
+   "origin": "plan"
+  },
+  {
+   "a": "J-3",
+   "b": "J-5",
+   "at": [
+    26,
+    20.0
+   ],
+   "kind": "door",
+   "origin": "plan"
+  },
+  {
+   "a": "J-7",
+   "b": "J-4",
+   "at": [
+    15.0,
+    26
+   ],
+   "kind": "arch",
+   "origin": "plan"
+  },
+  {
+   "a": "J-4",
+   "b": "J-9",
+   "at": [
+    14,
+    32.0
+   ],
+   "kind": "door",
+   "origin": "plan"
+  },
+  {
+   "a": "J-8",
+   "b": "J-3",
+   "at": [
+    34,
+    21.0
+   ],
+   "kind": "door",
+   "origin": "plan"
+  }
+ ],
+ "overlay": {
+  "labels": [],
+  "symbols": [
+   {
+    "kind": "trap",
+    "x": 33.0,
+    "y": 29.6,
+    "origin": "tables"
+   },
+   {
+    "kind": "pit",
+    "x": 14.72,
+    "y": 22.0,
+    "origin": "tables"
+   },
+   {
+    "kind": "chest",
+    "x": 27.0,
+    "y": 32.4,
+    "origin": "tables"
+   },
+   {
+    "kind": "chest",
+    "x": 30.0,
+    "y": 15.6,
+    "origin": "tables"
+   },
+   {
+    "kind": "chest",
+    "x": 18.0,
+    "y": 34.4,
+    "origin": "tables"
+   },
+   {
+    "kind": "chest",
+    "x": 34.72,
+    "y": 7.28,
+    "origin": "tables"
+   },
+   {
+    "kind": "chest",
+    "x": 7.28,
+    "y": 34.72,
+    "origin": "tables"
+   }
+  ]
+ },
+ "bounds": [
+  2.0,
+  2.0,
+  42.0,
+  2.0,
+  42.0,
+  42.0,
+  2.0,
+  42.0
+ ],
+ "legend": true
+}

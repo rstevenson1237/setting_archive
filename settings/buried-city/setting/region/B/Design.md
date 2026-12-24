@@ -5,7 +5,7 @@ gardens, the walk and the market, a street runs north from the gate to the quart
 lane runs west to the old granary and the loft behind it.
 
 ```kdl
-Design B.a locations="B.1, B.2, B.3, B.4, B.5, B.6, B.7, B.8, B.9, B.10" seed=9 score="80" approved="2026-11-18"
+Design B.a locations="B.1, B.2, B.3, B.4, B.5, B.6, B.7, B.8, B.9, B.10" seed=6 score="100" approved="2026-12-24"
 Fill B.a locations="B.1" width=40 length=25
 Fill B.a locations="B.2" width=110 length=40
 Fill B.a locations="B.3" width=80 length=60
@@ -15,7 +15,7 @@ Fill B.a locations="B.6" width=120 length=80
 Fill B.a locations="B.7" width=220 length=170
 Fill B.a locations="B.8" width=120 length=20
 Fill B.a locations="B.9" width=25 length=20
-Fill B.a locations="B.10" width=15 length=15
+Fill B.a locations="B.10" width=15 length=15 xyz="-269,-219"
 Tie B.a from="B.1" to="B.2" bearing="north" distance="80 yards"
 Tie B.a from="B.1" to="B.3" bearing="east" distance="100 yards"
 Tie B.a from="B.1" to="B.4" bearing="north-east" distance="140 yards"
@@ -28,13 +28,13 @@ Street B.a past="B.1, B.2, B.4"
 Street B.a past="B.5, B.9" kind="lane"
 Fabric B.a kind=house share="30%"
 Place B.1 xyz="0,0" outline="rect 40 25" shape=rect
-Place B.2 xyz="0,240" outline="rect 110 40" shape=rect
-Place B.3 xyz="300,0" outline="rect 80 60" shape=rect
-Place B.4 xyz="297,297" outline="rect 100 50" shape=rect
-Place B.5 xyz="-360,0" outline="rect 70 50" shape=rect
-Place B.6 xyz="-318,-318" outline="rect 120 80" shape=rect
-Place B.7 xyz="0,-210" outline="rect 220 170" shape=rect
-Place B.8 xyz="233,-233" outline="rect 120 20" shape=rect
-Place B.9 xyz="-406,111" outline="rect 25 20" shape=rect
+Place B.2 xyz="39,234" outline="rect 110 40" shape=rect angle=309
+Place B.3 xyz="298,-57" outline="rect 80 60" shape=rect angle=311
+Place B.4 xyz="274,332" outline="rect 100 50" shape=rect angle=322
+Place B.5 xyz="-360,4" outline="rect 70 50" shape=rect angle=11
+Place B.6 xyz="-267,-361" outline="rect 120 80" shape=rect angle=338
+Place B.7 xyz="-12,-206" outline="rect 220 170" shape=rect angle=337
+Place B.8 xyz="232,-230" outline="rect 120 20" shape=rect angle=325
+Place B.9 xyz="-420,0" outline="rect 25 20" shape=rect angle=11
 Place B.10 xyz="-269,-219" outline="rect 15 15" shape=rect
 ```

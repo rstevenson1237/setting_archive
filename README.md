@@ -7,7 +7,7 @@ built by `.github/workflows/pages.yml` on every push to `main`, weekly, and on d
 - `settings.toml` - the settings the archive hosts, and for each the setting_builder ref
   whose tools build its site (`builder`) and, for one still being written, the ref its
   content comes from (`content`).
-- `settings/<slug>/` - a finished setting's `setting/`, `BRIEF.md` and `GENRE.md`, and the
+- `settings/<slug>/` - a finished setting's `setting/` (older ones also `BRIEF.md` and `GENRE.md`), and the
   `campaign/` rules and `class/` playbooks it was played with, as they were when it left
   setting_builder. Edit them here; setting_builder no longer holds them. A setting without
   its own `campaign/` or `class/` (one older than them) shows its `builder` ref's.
@@ -37,7 +37,7 @@ commit built it to `<slug>/archive.json`, which the index shows.
 
 The campaign log, location notes and party sheets live in the browser, under a key named for
 the setting, so each setting keeps its own and a setting's archived site shares them with its
-site in setting_builder. Thornmarch and Greywatch's tools predate them.
+site in setting_builder. Greywatch's tools predate them.
 
 ## Retiring the current setting
 

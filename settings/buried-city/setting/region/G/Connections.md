@@ -71,5 +71,5 @@ Connection G.21 to="G.20" type="Open"
 Connection G.21 to="G.29" type="Wooden"
 Connection G.29 to="G.21" type="Wooden"
 Connection G.21 to="G.14" type="Stone" { Secret trigger="press the worn stone" tell="tracks to blank wall" knows="the dreamers" }
-Connection G.14 to="G.21" type="Stone"
+Connection G.14 to="G.21" type="Stone" { Secret trigger="press the worn stone" tell="tracks to blank wall" knows="the dreamers" }
 ```

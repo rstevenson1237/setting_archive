@@ -17,7 +17,7 @@ Places:
 - G.5 - Sacks and tally sticks, and at the end a wall of newer stones in fresh mortar, a cold draught at its foot and a line of makers' script at its edge.
 
 Tables:
-Danger, 6 noticing to 1 acting
+d6 Danger
 6. Baying and a bone whistle carry from the kennels (G.1).
 5. A goblin hurries sacks from the loot hall (G.3) to the cavern (G.2).
 4. Cookfire smoke rolls down the passage from G.2; the next Search is at Disadvantage.

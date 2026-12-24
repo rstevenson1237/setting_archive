@@ -19,7 +19,7 @@ Landmarks:
 - B.7 - A black lake with floating lamps; reed boats on the stone shore, cold water.
 
 Places:
-- B.9 - A loft of unfinished masks above the granary, a lamp lit; five giant rats nest in the stock.
+- B.9 - A loft of unfinished masks beside the granary, a lamp lit; five giant rats nest in the stock.
 - B.10 - A passage climbing behind the granary wall to a barred door and a black stair, opened by pressing the carved face; two giant centipedes.
 
 Tables:

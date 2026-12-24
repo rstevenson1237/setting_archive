@@ -17,7 +17,7 @@ Places:
 - H.5 - Through a broken door: sacks along both walls, a makers' door smashed from its frame at the near end and square-cut stone at the far end, a cold draught under the sacks.
 
 Tables:
-Danger, 6 noticing to 1 acting
+d6 Danger
 6. Roaring and drumming carry from the feast hall (H.2).
 5. Two orcs stagger from H.2 to relieve the cairn watch (H.1).
 4. Spirit fumes drift from the still (H.4); a naked flame near them flares (Test of Constitution, 1d, Fire).

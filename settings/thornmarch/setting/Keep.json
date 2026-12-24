@@ -40,7 +40,7 @@
       {
         "text": "A",
         "x": 31,
-        "y": 28.5,
+        "y": 28.6,
         "kind": "region",
         "origin": "tables"
       },
@@ -124,7 +124,7 @@
       {
         "text": "A.12",
         "x": 12.3,
-        "y": 42,
+        "y": 43,
         "kind": "place",
         "origin": "tables"
       },
@@ -212,7 +212,7 @@
       {
         "kind": "poi",
         "x": 11.5,
-        "y": 42,
+        "y": 43,
         "origin": "tables"
       },
       {
@@ -225,7 +225,7 @@
   },
   "require": [
     {
-      "id": "A-walls",
+      "id": "A.a-walls",
       "kind": "terrain",
       "origin": "tables",
       "area": {
@@ -235,16 +235,16 @@
           58,
           9,
           58,
-          45.9,
+          45.85,
           9,
-          45.9
+          45.85
         ]
       },
       "terrain": "grass",
       "share": 0.95
     },
     {
-      "id": "A-walls-clear",
+      "id": "A.a-walls-clear",
       "kind": "clear",
       "origin": "tables",
       "area": {
@@ -254,9 +254,9 @@
           58,
           9,
           58,
-          45.9,
+          45.85,
           9,
-          45.9
+          45.85
         ]
       }
     },
@@ -421,7 +421,7 @@
       "area": {
         "circle": [
           11.5,
-          42,
+          43,
           1.5
         ]
       },
