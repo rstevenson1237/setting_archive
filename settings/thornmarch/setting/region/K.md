@@ -4,8 +4,6 @@ Overview: The Zurnaz's den in the dry fork off the east wall, paid by the Black 
 
 Approach: Up the dry fork (E.7) from the ravine's east wall, 50 yards along a dry stream bed under an overhang, with Bugbears hidden above the bed day and night. A back stair runs from the den up to the shrine, behind a plastered door.
 
-Conditions: Dry stream bed and natural cave, ceilings 7 to 20 feet. No light but what the party carries. Sound dies at once in the soft dust. Footing is dry silt that holds tracks. The air is still, and a lit fire shows from the ravine.
-
 Entrances:
 - K.1 - A low cave mouth behind a sooty hide screen, soot handprints round it and a bugbear dozing on a stool behind the screen.
 

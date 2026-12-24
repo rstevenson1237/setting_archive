@@ -1,19 +1,15 @@
-Procedures of Thornmarch
+Campaign Playbook of Thornmarch
 
-## Ruleset
-These procedures assume the light d6 ruleset and add only what it leaves to a setting.
-- A character has three Action Dice: Combat, Skill and Magic.
-- A region's Difficulty die is rolled for each group action.
-- A 1 is a FAILURE, a 2 or 3 a COMPLICATION, and a 4 or more a SUCCESS.
-- A Test rolls the matching Action Die: Constitution the Combat die, Fate the Skill die, Sanity the Magic die.
-- A WOUND is permanent; a Wound of a Type is rolled on that Type's table below.
-
-## Forced Dangers
-A hazard states a trigger, a Test, a count of Tests and a penalty. A Test of Constitution costs a Wound of a Type; a Test of Fate costs a named Condition; a Test of Sanity costs a Madness. A hazard that shows itself (a sign, a smell, a sound) gives a party the choice to avoid it; one that does not springs on whoever triggers it. The count follows the hazard's cost: Nuisance 1 Test, Damaging 2, Lethal 3.
-
-One failed Test costs a Wound. A Wound past a character's Maximum is death, and a first-level Maximum is low: one or two Wounds fell a first-level character. Poison is save or die at that level: a first-level character who fails any Test of a Lethal Poison dies, and takes no Wound. A Test of Sanity is called for only by Chaos itself, never by an ordinary creature.
+## House Rules
+- **Forced Dangers** - a hazard's damage sets its Test and its cost. Nuisance is a Test of Fate for a Condition. Damaging is a Test of Constitution or Sanity for a Condition: on a SUCCESS the danger is held off, a COMPLICATION loses the die rolled, and a FAILURE suffers the Condition. Lethal is a Test of Constitution for a Wound of a Type, or of Sanity for a Madness, of the severity the hazard states, one to three. A hazard that shows itself (a sign, a smell, a sound) gives a party the choice to avoid it; one that does not springs on whoever triggers it (Rule: Forced Danger).
+- **Lethality** - a first-level Maximum is low: one or two Wounds fell a first-level character. Poison is save or die at that level: a first-level character who runs out of dice on a Lethal Poison Test dies, and takes no Wound (Rule: Wounds).
+- **Madness** - a Test of Sanity is called for only by Chaos itself, never by an ordinary creature (Rule: Madness).
+- **Numbers appearing** - set for a party of five first-level characters; for each character more or fewer, add or take away one creature per AD of 1 (Rule: Creatures and Non-Player Characters).
+- **Places** - a place is fixed by a compass point and a distance, in its rating's unit (Rule: Regional Modes of Play).
 
 ## Wounds
+A Wound is rolled on its Type's table, 1 the worst and 6 the mildest, and leaves a Condition until its cure (Rule: Wounds).
+
 ### Piercing
 | d6 | Wound |
 |---|---|
@@ -55,6 +51,8 @@ One failed Test costs a Wound. A Wound past a character's Maximum is death, and 
 | 6 | Skin that will not take a bandage - Disadvantage on every Test of Constitution against fire. |
 
 ## Madness
+A Test of Sanity's FAILURE rolls on this table (Rule: Madness).
+
 | d6 | Madness |
 |---|---|
 | 1 | Terror - Frightened of the source, and will not go near it again. |
@@ -78,46 +76,58 @@ A Madness other than 4 lasts until a cleric of Law lifts it.
 - **Burning** - a Test of Constitution each Round, Fire, until put out with water, earth or a cloak.
 
 ## Coin and Prices
-The common silver coin, cn, is the unit of every value in this setting, and a hundred cn weigh 1 wt. Copper pennies pay for a meal, a mug of ale and the like, and are never counted. A gold piece is worth 10 cn and weighs as a silver coin does. Gold, foreign and old coin is changed to cn at a changer's stall for a 3% fee; goods taken to resale fetch 80% of their value, a 20% fee.
+The common silver coin, cn, is the unit of every value (Rule: Value). Copper pennies pay for a meal, a mug of ale and the like, and are never counted. A gold piece is worth 10 cn and weighs as a silver coin does. Gold, foreign and old coin is changed to cn at a changer's stall for a 3% fee; goods taken to resale fetch 80% of their value, a 20% fee. Each good's weight is in wt (Rule: Encumbrance).
 
-| Goods and services | Price |
-|---|---|
-| A bed for a night | 10 cn |
-| A day's rations | 5 cn |
-| A torch | 3 cn |
-| A flask of lamp oil | 6 cn |
-| A lantern | 60 cn |
-| Hemp rope, 50 ft | 15 cn |
-| A backpack | 10 cn |
-| A waterskin | 5 cn |
-| Iron spikes, twelve | 5 cn |
-| A crowbar | 10 cn |
-| A dagger | 30 cn |
-| A spear | 50 cn |
-| A sword | 100 cn |
-| A short bow | 100 cn |
-| Twenty arrows | 20 cn |
-| A shield | 50 cn |
-| Leather armour | 100 cn |
-| A chain shirt | 300 cn |
+| Goods and services | Price | wt |
+|---|---|---|
+| A bed for a night | 10 cn | - |
+| A day's rations | 5 cn | light |
+| A torch | 3 cn | light |
+| A flask of lamp oil | 6 cn | light |
+| A lantern | 60 cn | 1 |
+| Hemp rope, 50 ft | 15 cn | 1 |
+| A backpack | 10 cn | 0 |
+| A waterskin | 5 cn | 1 |
+| Iron spikes, twelve | 5 cn | 1 |
+| A crowbar | 10 cn | 1 |
+| A dagger | 30 cn | 1 |
+| A spear | 50 cn | 2 |
+| A sword | 100 cn | 1 |
+| A short bow | 100 cn | 1 |
+| Twenty arrows | 20 cn | 1 |
+| A shield | 50 cn | 1 |
+| Leather armour | 100 cn | 1 |
+| A chain shirt | 300 cn | 2 |
+
+A hireling is paid in advance, by the day or the task (Rule: Hirelings).
 
 | Hireling | Wage a day |
 |---|---|
-| Porter | 10 cn |
-| Torchbearer | 15 cn |
-| Driver | 30 cn |
-| Mercenary, light | 30 cn |
-| Mercenary, heavy | 60 cn |
-| Sage | 100 cn and up |
+| Porter | 1 cn |
+| Driver | 3 cn |
+| Torchbearer | 10 cn |
+| Mercenary, light | 10 cn |
+| Mercenary, heavy | 50 cn |
+| Sage | 100 to 1000 cn |
+
+## Downtime and Upkeep
+- **Experience** - each cn spent on a Downtime move, times its multiplier, is 1 xp, and a level is taken only at rest in the keep (Rule: Level).
+- **Carousing** - at the Traveller's Inn or the Broken Wheel, at the spend the region's Difficulty die sets; the table below gives the effect (Rule: Carousing).
+- **Philanthropy** - a gift to the Chapel of Law or the keep's garrison, 1000 cn for each of the faction's Action Dice (Rule: Philanthropy).
+- **Training** - from a master in the keep, 1000 cn for each of the trainee's levels (Rule: Training).
+- **Research** - only at the Chapel of Law or with a sage, at the spend the region's Difficulty die sets (Rule: Research).
+- **Upkeep** - 50 cn a month for each character, paid on the first day of the month spent in the keep, for a bed and board (Rule: Value).
+- **Tithes** - a character sworn to a faction pays it a tenth of the coin they bring back (Rule: Value).
 
 ## Time and Distance
-- **SAFE regions** measure in feet indoors, yards outdoors and miles on safe roads, and keep time in days.
-- **WILD regions** measure in yards and miles and keep time in watches of four hours, six to a day. A watch of travel covers 8 miles on a road, 4 off it and 2 through the worst ground (marsh, thicket, scree). A day lost to rest or weather covers nothing.
-- **DANGEROUS regions** measure in feet indoors and yards outside and keep time in turns, as the Tracker gives; a Round is one minute, and light that fails is darkness.
-- **Tracker** - a DANGEROUS turn is 10 minutes, 6 to an hour; a torch lasts 6 turns and a lantern's oil 24; Difficulty is rolled each turn on the region's die, and a 1 advances Danger one band toward 1.
-- A place is fixed by a compass point and a distance, in its region type's unit.
+- **SAFE regions** keep time in days, and roll their d6 Events on a party's arrival and each week it stays (Rule: Regional Modes of Play).
+- **WILD regions** keep time in watches of four hours, six to a day, and a party travels at the Navigate pace: 8 miles a watch on a road, 4 off it and 2 through the worst ground (marsh, thicket, scree) (Rule: Navigate).
+- **DANGEROUS regions** keep time in turns; a Round is one minute, and light that fails is darkness (Rule: Regional Modes of Play).
+- **Tracker** - a DANGEROUS turn is 10 minutes, 6 to an hour; a torch lasts 6 turns and a lantern's oil 24; Difficulty is rolled each turn on the region's die, and each FAILURE advances the Danger die one face toward 1 (Rule: Danger Table).
 
 ## Weather
+Each roll's weather lasts as many days as the roll (Rule: Weather Table).
+
 | d6 | Weather |
 |---|---|
 | 1 | Storm - the ravine's stream runs high and the wood paths turn to mud; no travel on open ground. |
@@ -128,7 +138,7 @@ The common silver coin, cn, is the unit of every value in this setting, and a hu
 | 6 | Clear, with a steady wind off the hills. |
 
 ## Encounters
-A party meets an Encounter at a distance rolled on this table unless the Encounter already fixes it.
+Each FAILURE of a WILD region's Difficulty die rolls its d6 Encounter table, met in the next watch at a distance rolled below unless the Encounter fixes it (Rule: Encounter Table).
 
 | d6 | Distance |
 |---|---|
@@ -139,15 +149,13 @@ A party meets an Encounter at a distance rolled on this table unless the Encount
 | 5 | Heard or smelled, and not yet seen. |
 | 6 | Signs or tracks only. |
 
-A region's Danger track is a d6 read against these bands, and its Brief gives each its own instance:
+A DANGEROUS region's Danger die starts at 6, advances toward 1 on each FAILURE, and resets to 6 when it advances past 1 and when the party leaves and re-enters (Rule: Danger Table). Its Brief gives each band its own instance:
 - **6** - warnings and atmosphere: a smell, a sound, scratches on stone.
 - **5** - ominous signs: fresh tracks, refuse, a light seen far off.
 - **4** - an environmental hazard that asks for a Test.
 - **3** - traps, obstacles or a minor guardian.
 - **2** - danger close by, avoided only with careful action.
 - **1** - a forced encounter or a major hazard.
-
-Numbers appearing are set for a party of five first-level characters; for each character more or fewer, add or take away one creature per AD of 1.
 
 ## Carousing
 | d6 | Effect |

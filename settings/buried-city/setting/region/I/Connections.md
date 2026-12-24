@@ -33,7 +33,7 @@ Connection I.9 to="I.13" type="Wooden"
 Connection I.13 to="I.9" type="Wooden"
 Connection I.3 to="I.13" type="Open"
 Connection I.13 to="I.3" type="Open"
-Connection I.1 to="I.14" type="Open" { Hazard type="Dart" damage="Nuisance" test="Constitution" wound="Piercing" { Secret trigger="tread the middle flag" tell="pocked walls" knows="the cult" } }
+Connection I.1 to="I.14" type="Open" { Hazard type="Dart" damage="Lethal" test="Constitution" tests=1 wound="Piercing" { Secret trigger="tread the middle flag" tell="pocked walls" knows="the cult" } }
 Connection I.14 to="I.1" type="Open"
 Connection I.14 to="I.11" type="Iron"
 Connection I.11 to="I.14" type="Iron"

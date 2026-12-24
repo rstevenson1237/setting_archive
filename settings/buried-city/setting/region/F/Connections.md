@@ -49,7 +49,7 @@ Connection F.16 to="F.20" type="Wooden"
 Connection F.20 to="F.16" type="Wooden"
 Connection F.6 to="F.20" type="Open"
 Connection F.20 to="F.6" type="Open"
-Connection F.7 to="F.18" type="Open" { Hazard type="Pit" damage="Nuisance" test="Constitution" wound="Crushing" { Secret trigger="tread the cracked flag" tell="a cracked flag" knows="nobody" } }
+Connection F.7 to="F.18" type="Open" { Hazard type="Pit" damage="Lethal" test="Constitution" tests=1 wound="Crushing" { Secret trigger="tread the cracked flag" tell="a cracked flag" knows="nobody" } }
 Connection F.18 to="F.7" type="Open"
 Connection F.18 to="F.19" type="Crude"
 Connection F.19 to="F.18" type="Crude"

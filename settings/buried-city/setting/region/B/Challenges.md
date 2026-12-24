@@ -6,7 +6,7 @@ Encounter B.2 doing="sing and paint behind their doors" reaction="Friendly" want
 Encounter B.3 doing="buy spores and talk shop" reaction="Wary" want="spores for their experiments" know="What the fungus does to the mind" { Faction faction="Sihuahet" present=3 members="three adepts" }
 Encounter B.4 doing="feast, drum and dance" reaction="Friendly" far="drums across the lake" { Creature bestiary="Masked Dreamer" count=20 }
 Encounter B.5 doing="hang webbed in the vault" reaction="Hostile" { Creature bestiary="Giant Spider" count=2 }
-Hazard B.6 type="Fog" damage="Damaging" test="Sanity" sign="glowing haze"
+Hazard B.6 type="Fog" damage="Lethal" test="Sanity" tests=2 sign="glowing haze"
 Hazard B.7 type="Cold" damage="Nuisance" test="Fate" condition="Exposed" sign="mist off black water"
 Encounter B.8 doing="hang under the quay lamps" reaction="Hostile" far="thin beating wings" { Creature bestiary="Stirge" count=6 }
 Encounter B.9 doing="nest in the mask stock" reaction="Hostile" { Creature bestiary="Giant Rat" count=5 }

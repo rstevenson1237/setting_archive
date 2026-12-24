@@ -73,9 +73,9 @@ def resolve(repo: Path, ref: str) -> str:
     sys.exit(f"setting_builder has no ref {ref!r}")
 
 
-def build_one(repo: Path, s: dict, out: Path, pdf: bool) -> dict:
+def build_one(repo: Path, s: dict, out: Path, pdf: bool, builder: str | None = None, check: bool = False) -> dict:
     """Build one setting's site into out/<slug>; return what built it."""
-    tools = resolve(repo, s["builder"])
+    tools = resolve(repo, builder or s["builder"])
     content = resolve(repo, s["content"]) if s.get("content") else None
     target = out / s["slug"]
     with tempfile.TemporaryDirectory() as tmp:
@@ -100,8 +100,8 @@ def build_one(repo: Path, s: dict, out: Path, pdf: bool) -> dict:
                         shutil.copy2(source / name, work / name)
             if target.exists():
                 shutil.rmtree(target)
-            subprocess.run([sys.executable, "tools/build_site.py", "--out", str(target)],
-                           cwd=work, check=True)
+            subprocess.run([sys.executable, "tools/build_site.py", "--out", str(target),
+                            *(["--check"] if check else [])], cwd=work, check=True)
             if pdf:
                 found = re.search(r'href="([^"/]+\.pdf)"', (target / "index.html").read_text(encoding="utf-8"))
                 if found:
@@ -126,7 +126,7 @@ def write_index(out: Path, repo: Path) -> None:
         (fonts / font).write_bytes(data)
     items = []
     for s in settings():
-        if not (out / s["slug"] / "index.html").exists():
+        if not (out / s["slug"] / "archive.json").exists():
             continue
         made = json.loads((out / s["slug"] / "archive.json").read_text(encoding="utf-8"))
         items.append(f"""  <li>
@@ -178,7 +178,7 @@ def cmd_build(args) -> int:
     for s in (known[slug] for slug in args.slugs) if args.slugs else known.values():
         print(f"== {s['slug']}", flush=True)
         try:
-            build_one(repo, s, out, args.pdf)
+            build_one(repo, s, out, args.pdf, args.builder, args.check)
         except subprocess.CalledProcessError as err:
             failed.append(s["slug"])
             print(f"error: {s['slug']} did not build: {err}", file=sys.stderr)
@@ -224,6 +224,8 @@ def main() -> int:
     b.add_argument("slugs", nargs="*", help="only these settings (default: all)")
     b.add_argument("--out", default="_site")
     b.add_argument("--pdf", action="store_true", help="also build each setting's PDF (needs WeasyPrint)")
+    b.add_argument("--builder", help="build with this setting_builder ref instead of each setting's own")
+    b.add_argument("--check", action="store_true", help="fail a setting whose site leaves out anything it holds")
     i = sub.add_parser("import", help="keep a setting's content here, from setting_builder's history")
     i.add_argument("slug")
     i.add_argument("--ref", required=True, help="the setting_builder commit, tag or branch holding it")

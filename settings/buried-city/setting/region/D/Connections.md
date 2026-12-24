@@ -18,12 +18,12 @@ Connection D.6 to="D.5" type="Archway"
 Connection D.6 to="D.12" type="Stone"
 Connection D.6 to="E.1" type="Open" climb=-20
 Connection D.7 to="D.3" type="Open"
-Connection D.8 to="D.2" type="Open" { Hazard type="Dart" damage="Nuisance" test="Constitution" wound="Piercing" { Secret trigger="touch the sill" tell="pinholes in the jambs" knows="the tomb robbers" } }
+Connection D.8 to="D.2" type="Open" { Hazard type="Dart" damage="Lethal" test="Constitution" tests=1 wound="Piercing" { Secret trigger="touch the sill" tell="pinholes in the jambs" knows="the tomb robbers" } }
 Connection D.8 to="C.3" type="Stone" climb=20
 Connection D.9 to="D.1" type="Archway"
 Connection D.9 to="D.2" type="Stone"
 Connection D.9 to="D.5" type="Stone" { Encounter doing="copy the name plates" reaction="Wary" know="the order of the kings" { Faction faction="Sihuahet" present=1 members="an adept" } }
-Connection D.10 to="D.4" type="Open" { Hazard type="Pit" damage="Nuisance" test="Constitution" wound="Crushing" { Secret trigger="wade the deep drift" tell="dust sunk, hollow" knows="nobody" } }
+Connection D.10 to="D.4" type="Open" { Hazard type="Pit" damage="Lethal" test="Constitution" tests=1 wound="Crushing" { Secret trigger="wade the deep drift" tell="dust sunk, hollow" knows="nobody" } }
 Connection D.10 to="C.4" type="Stone" climb=20
 Connection D.11 to="D.4" type="Stone"
 Connection D.11 to="D.12" type="Open"

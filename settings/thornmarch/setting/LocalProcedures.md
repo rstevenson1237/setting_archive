@@ -2,7 +2,7 @@ Local Procedures of Thornmarch
 
 ### Knucklebones at the Broken Wheel
 Kind: contest
-Extends: Opposed roll
+Extends: The General Move
 Found at: A.4 The Broken Wheel
 Roll: Skill - the party's player and the landlady's house each roll for the pot; the higher die wins and a tie is rolled again.
 Stakes: A stake of 5 to 100 cn per player; the house takes 10% of any pot the party wins.

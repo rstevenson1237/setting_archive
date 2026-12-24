@@ -2,7 +2,7 @@ Tongues of Thornmarch
 
 ## The Common Tongue
 Spoken by: side - Law: the keep, the realm behind it, and everyone who deals with them.
-Consonants: b, d, f, g, h, k, l, m, n, p, r, s, t, w, y
+Consonants: b, c, d, f, g, h, k, l, m, n, p, r, s, sh, t, th, v, w, y
 Vowels: a, e, i, o, u
 Syllable: (C)(C)V(C)(C), closed or open, English-shaped
 Affixes: -ton - place; -mere - water; -er - belonging; -ling - smallness; un- - negation
@@ -33,7 +33,7 @@ Coined here:
 Spoken by: side - Neutrality: outlaws, lizard-folk, carriers and anyone who looks after themselves.
 Consonants: c, ch, j, l, n, r, s, sh, t, v
 Vowels: a, e, i, o, ee
-Syllable: CVCV, open at the end, with a doubled consonant between (-tt-, -ss-, -nn-)
+Syllable: CV(C)CV, open at the end, with a doubled consonant between (-tt-, -ss-, -nn-)
 Affixes: -et - smallness; -sh - plural; -ca - belonging; ne- - negation; -ra - place
 
 Roots:
@@ -62,7 +62,7 @@ Coined here:
 Spoken by: side - Chaos: the tribes of the ravine and the priests of the shrine.
 Consonants: g, k, kh, z, zh, r, m, n, b, dr
 Vowels: u, a, o, short
-Syllable: CVC or CVCC, always closed and clipped
+Syllable: CVC(C), always closed and clipped
 Affixes: -uk - belonging; gu- - smallness; -zor - place; ko- - negation; -ar - plural
 
 Roots:
@@ -99,7 +99,7 @@ Coined here:
 Spoken by: departed - the makers of the ravine's works, met only cut into its walls.
 Consonants: l, m, n, s, v, th, d, r, h
 Vowels: a, e, i, o, ae, ei
-Syllable: CV or CVV, always open and long
+Syllable: (C)V(V), always open and long
 Affixes: -sae - place; -ve - belonging; ne- - negation; -thi - age; -na - plural
 
 Roots:

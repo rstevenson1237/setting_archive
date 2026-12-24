@@ -23,7 +23,7 @@ Connection J.5 to="J.9" type="Stone"
 Connection J.9 to="J.5" type="Stone"
 Connection J.4 to="J.9" type="Stone"
 Connection J.9 to="J.4" type="Stone"
-Connection J.1 to="J.8" type="Wooden" { Hazard type="Dart" damage="Nuisance" test="Constitution" wound="Piercing" { Secret trigger="part the hanging" tell="pinholes in the jamb" knows="the lieutenants" } }
+Connection J.1 to="J.8" type="Wooden" { Hazard type="Dart" damage="Lethal" test="Constitution" tests=1 wound="Piercing" { Secret trigger="part the hanging" tell="pinholes in the jamb" knows="the lieutenants" } }
 Connection J.8 to="J.1" type="Wooden"
 Connection J.8 to="J.3" type="Wooden"
 Connection J.3 to="J.8" type="Wooden"

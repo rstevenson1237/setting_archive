@@ -52,7 +52,7 @@ Connection G.22 to="G.23" type="Stone"
 Connection G.23 to="G.22" type="Stone"
 Connection G.23 to="G.24" type="Open"
 Connection G.24 to="G.23" type="Open"
-Connection G.24 to="G.11" type="Open" { Hazard type="Dart" damage="Nuisance" test="Constitution" wound="Piercing" { Secret trigger="touch a mourner" tell="pinholes in the paint" knows="Ruhiahe" } }
+Connection G.24 to="G.11" type="Open" { Hazard type="Dart" damage="Lethal" test="Constitution" tests=1 wound="Piercing" { Secret trigger="touch a mourner" tell="pinholes in the paint" knows="Ruhiahe" } }
 Connection G.11 to="G.24" type="Open"
 Connection G.24 to="G.25" type="Wooden"
 Connection G.25 to="G.24" type="Wooden"

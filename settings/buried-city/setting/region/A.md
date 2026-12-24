@@ -22,7 +22,7 @@ Places:
 - A.9 - A cool cellar under the roofed house, shelves of old jars and two giant centipedes on the ceiling.
 
 Tables:
-d6 Dressing and Challenges
+d6 Encounter
 1. Wind in hollow faces: the statues' door sings low.
 2. Sand sifting over stone; awnings sag and a heap of fallen stone lies beneath.
 3. Smoke at dusk over the south ruins; tomb robbers are in camp.
