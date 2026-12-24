@@ -4,10 +4,10 @@
   "gen": {
     "land": "inland",
     "sea": 0,
-    "moisture": 0.6,
+    "moisture": 0.1,
     "roughness": 0.3,
     "relief": 0.2,
-    "rivers": 2,
+    "rivers": 0,
     "simplify": 3,
     "feature": 40
   },
@@ -233,8 +233,6 @@
       "path": "road",
       "origin": "tables",
       "points": [
-        23,
-        23,
         23.8,
         23,
         21.4,

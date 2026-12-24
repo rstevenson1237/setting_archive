@@ -1,6 +1,6 @@
 # Genre
 
-The answers to the genre questions in `patterns/Setting_Schema.md`, one per question, in its order.
+The answers to the genre questions in `templates/setting/Genre.md`, one per question, in its order.
 
 - **Reference** - 1981 Basic/Expert Dungeons & Dragons, and its module *The Lost City*: a
   city buried in the desert, a stepped pyramid at its centre, and beneath it a dungeon
