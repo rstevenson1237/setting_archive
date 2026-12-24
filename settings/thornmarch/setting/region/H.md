@@ -4,8 +4,6 @@ Overview: The Rokmok's warren of gutted makers' halls at the head of the west wa
 
 Approach: One mouth behind the orc ledge (E.4), a cairn of skulls before it and two Orcs on watch day and night. A makers' passage runs from the stores toward the goblins' hold; the Rokmok have walled their end and think it ends there.
 
-Conditions: Gutted makers' halls of cut stone, ceilings 12 feet and rooms wide and square. Light is torches in iron brackets. Sound is lost in the big halls. Footing is slick with spilled brew and offal. The air reeks of smoke and meat, and a lit fire is no alarm here.
-
 Entrances:
 - H.1 - Skulls heaped to a man's height beside its door, rib bones across the floor and a notched tusk nailed over the arch at its back.
 

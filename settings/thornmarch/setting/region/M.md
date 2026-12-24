@@ -4,8 +4,6 @@ Overview: The makers' first shrine, cut into the cliff above the maze and reopen
 
 Approach: Three ways in: the shrine stair from the ravine's head (E.9), watched by acolytes at its gong; a makers' passage climbing from the Minotaur's lair (L.5); and the bugbears' back stair from their den (K.4). The stair-hall's inner door is barred at night.
 
-Conditions: Makers' cut stone, ceilings 14 to 20 feet and halls wide. Light is black candles and a fire in the sanctum. Chanting carries along the halls and hides small noises. Footing is smooth stone, stained black before the altar. The air is thick with incense, and a lit fire changes nothing.
-
 Entrances:
 - M.1 - A cold hall at the stair's head, black stains spreading from a banded inner door barred from within at dusk.
 

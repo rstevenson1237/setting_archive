@@ -79,6 +79,7 @@ Fields: Soldier
 
 ### The Sellaca
 Form: tongue
+Gloss: the mere folk
 AD: 2d6
 Want: sealed - the mere closed to strangers.
 Identity: Bundles of reed tied with red thread on causeway posts; fish-bone spear points set upright in the mud.
@@ -102,6 +103,7 @@ Fields: Lizard Man
 
 ### The Gubak
 Form: tongue
+Gloss: the warren kobolds
 AD: 1d6
 Want: debt - the tribute owed to the goblins paid before it is collected.
 Identity: A grinning dog-face chalked on rock; strings of tin and bone hung across passages as rattles.
@@ -125,6 +127,7 @@ Fields: Kobold
 
 ### The Zhakuk
 Form: tongue
+Gloss: the wolf goblins
 AD: 2d6
 Want: resource - what the road carries.
 Identity: A black tar thumbprint on doors and on every bale taken; a wolf skull on a pole at the cave mouth.
@@ -148,6 +151,7 @@ Fields: Goblin, Wolf
 
 ### The Rokmok
 Form: tongue
+Gloss: the tusk orcs
 AD: 3d6
 Want: rival - the goblin tribe broken.
 Identity: A notched tusk nailed above a door; a cairn of skulls at the cave mouth.
@@ -171,6 +175,7 @@ Fields: Orc
 
 ### The Burgnaz
 Form: tongue
+Gloss: the red hands
 AD: 3d6
 Want: legitimacy - the shrine's favour, and a name above the other tribes.
 Identity: A red-dyed sash worn by every warrior; a red hand stencilled beside each gate and spears planted upright in ranks before it.
@@ -194,6 +199,7 @@ Fields: Hobgoblin
 
 ### The Kurzun
 Form: tongue
+Gloss: the slavers
 AD: 2d6
 Want: person - captives to sell, and a buyer who pays.
 Identity: Strips of spotted hide hung from door lintels; iron collars hung at the den mouth.
@@ -217,6 +223,7 @@ Fields: Gnoll
 
 ### The Zurnaz
 Form: tongue
+Gloss: the soot hands
 AD: 2d6
 Want: route - the tithe path from every cave to the shrine kept open and paid.
 Identity: A soot handprint at head height on rock; a row of sticks stuck in the ground, the tops smeared dark.

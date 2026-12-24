@@ -4,8 +4,6 @@ Overview: The Gubak's warren of dug passages on the ravine's west wall, nearest 
 
 Approach: One mouth, a crawlhole at the back of the kobold ledge (E.2), grinning faces chalked over it. Two Kobolds watch it by day and one by night, and rattles hang across the first passage.
 
-Conditions: Dug earth and soft rock, passages 4 feet high and 3 wide, so a man goes crouched and a weapon longer than a spear cannot swing. No light but tallow lamps and the party's own. Sound carries straight along passages and dies at bends. Footing is loose, damp earth over pits. The air is close; a lit fire fills the passages with smoke that drives the Gubak deep.
-
 Entrances:
 - F.1 - Runs west into the earth behind the crawlhole, dripping from the roof, tin rattles hung along it and tripwires at knee height round two bends.
 

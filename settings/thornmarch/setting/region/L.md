@@ -4,8 +4,6 @@ Overview: A maze of makers' passages in the cliff's foot at the ravine's head, k
 
 Approach: One door at the foot of the cliff off the ravine's head (E.8), barred with a lock and watched by the Minotaur. A makers' passage runs from the maze's far end up to the shrine.
 
-Conditions: Makers' cut stone, passages 6 feet wide and ceilings 10 feet, every turn alike. No light but what the party carries. Sound loses its direction: a bellow seems to come from all sides. Footing is dry and worn smooth. The air is cold and dry, and a lit fire gives light but no smoke.
-
 Entrances:
 - L.1 - A vestibule behind the door, barred on this side by an oak bar in iron brackets and locked on both, an archway opening into the dark passages.
 

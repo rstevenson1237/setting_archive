@@ -68,7 +68,7 @@ dangerous {
   rate High Purpose=1 Dressing=1 Challenges="1-2" Rewards="1-2"
   rate Medium Dressing=1 Challenges=1 Rewards="0-1"
   rate Low Dressing=1 Rewards="0-1"
-  words Overview=100 Approach=70 Conditions=70 Entrances=60 Prizes=50 Places=35 Tables=25
+  words Overview=100 Approach=70 Entrances=60 Prizes=50 Places=35 Tables=25
   target Location.type High="17%" Medium="50%" Low="33%"
   target Hazard.damage Nuisance="40%" Damaging="40%" Lethal="20%"
   target Reward.contents Keys="10%" Lore="15%"

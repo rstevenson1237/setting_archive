@@ -4,8 +4,6 @@ Overview: The Kurzun's den on the east wall above the hobgoblins, with pens of c
 
 Approach: One mouth behind the gnoll ledge (E.6), iron collars hung at its edge and Gnolls lounging on the ledge by day. A makers' passage runs from the den toward the hobgoblins' hold, and the Kurzun have sealed their end with a heap of stone.
 
-Conditions: Natural cave, rough floor and ceilings 6 to 15 feet. Light is cookfires. Sound is a constant laughing and howling that hides small noises. Footing is trampled dung and bone. The air is foul, and a lit fire makes the captives scream and the Gnolls laugh.
-
 Entrances:
 - J.1 - Iron collars hung from hooks round the cave mouth, a strip of spotted hide nailed over the lintel and knucklebones across the floor.
 

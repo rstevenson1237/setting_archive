@@ -18,7 +18,8 @@ content = "main"
 slug = "buried-city"
 title = "The Buried City"
 tagline = "A city under the dunes, and under it a pyramid that goes down to a demon"
-builder = "main"
+# main before the map configuration moved the brief into setting/ (setting_builder PR 154)
+builder = "5b7e422"
 
 [[setting]]
 slug = "thornmarch"

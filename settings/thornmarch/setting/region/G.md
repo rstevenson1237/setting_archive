@@ -4,8 +4,6 @@ Overview: The Zhakuk's hold on the west wall above the kobolds, with the Wolves 
 
 Approach: One mouth behind the goblin ledge (E.3), a Goblin in a notch above it by day and the Wolves loosed at dusk. A makers' passage runs from the stores toward the Rokmok's warren; the Zhakuk have walled their end and think it ends there.
 
-Conditions: Natural cave widened with picks, ceilings 8 to 12 feet and passages wide enough for two abreast. Light is tallow lamps and cookfires. Sound carries along the main passage and dies in side caves. Footing is bone, scraps and filth, and the air stinks of wolf. A lit fire sends its smoke out through the mouth, and the Wolves bolt for the kennel.
-
 Entrances:
 - G.1 - Iron-barred kennels cut into both walls, gnawed bones heaped before them and tar thumbprints on every cage door.
 

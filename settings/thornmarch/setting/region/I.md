@@ -4,8 +4,6 @@ Overview: The Burgnaz's hold on the east wall, behind a built wall, with barrack
 
 Approach: One mouth behind the hobgoblin ledge (E.5): a timber and stone wall with a gate, spears planted in ranks before it, and a pair on guard day and night, relieved on the watch. A makers' passage runs from the barracks toward the gnolls' den, closed with an iron grate.
 
-Conditions: Dressed makers' stone with timber braces, ceilings 10 feet and passages wide enough for a shield line. Light is oil lamps in niches. Sound carries along the straight halls to the gate. Footing is swept and dry. The air is clean, and a lit fire is smothered at once by a watch trained to do it.
-
 Entrances:
 - I.1 - A passage behind the wall, arrow slits in both its walls, barred from within.
 
