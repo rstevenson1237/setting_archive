@@ -1,0 +1,25 @@
+// What Zamiun must do that no table says.
+map "B.a" {
+  why "The one place on the way down where a party can eat, trade and be welcome, as long as it wears a mask. Everything faces the lake, so a light or a bare face is seen from every quay. What the party came for, the way down, is hidden at the abandoned end, away from the feasting."
+  place "B.2" kind="cut-rooms"
+  place "B.4" kind="hall"
+  place "B.6" kind="fungus"
+  place "B.7" kind="water, deep-water"
+  place "B.8" kind="quay" size="any"
+  place "B.10" side=below
+  way "B.1" "B.8" by=street
+  way "B.8" "B.7" by=street
+  way "B.8" "B.6" by=street
+  way "B.8" "B.4" by=street
+  way "B.4" "B.2" by=street
+  way "B.4" "B.3" by=street
+  way "B.5" "B.10" by=down
+  must first="B.8" from="B.1"
+  must seen="B.8,B.4"
+  must seen="B.7,B.6"
+  must unseen="B.4,B.5"
+  must walk="B.1,B.5" least=120
+  must "the quay runs some 120 yards from the gate round the lake's north shore to the gardens, with its four stops along it"
+  must "the granary stands west of the city, its loft in the next building west, its hidden way in the south wall"
+  must "a party can cross the city by water or by street"
+}

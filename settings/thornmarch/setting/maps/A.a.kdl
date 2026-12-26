@@ -1,0 +1,23 @@
+// What Roadsend Keep must do that no table says.
+map "A.a" {
+  why "The party outfits, hires and sells here between trips to the ravine. Strangers are free of the outer yard and see the inner ward only through its gate. Two agents of the Black Altar work where every party must pass: one at the main gate's ledger, one in the chapel."
+  place "A.3" kind="inn"
+  place "A.4" kind="inn"
+  place "A.6" kind="forge"
+  place "A.9" kind="temple"
+  place "A.10" kind="hall, keep"
+  place "A.11" kind="barracks"
+  place "A.12" side=below
+  place "A.13" side=below
+  way "A.4" "A.12" by=down
+  way "A.10" "A.13" by=down
+  must gates=3
+  must seen="A.1,A.8"
+  must first="A.3" from="A.1"
+  must walk="A.1,A.10" least=350
+  must "an inner wall with one gate at its middle cuts off the eastern third"
+  must "the curtain wall is about 160 yards by 120, on a bare hill"
+  must "the carters' guildhall stands on the north side of the market yard"
+  must "the barracks have the only way up to the wall walk"
+  must "the tunnel comes out in the hillside beyond the east wall"
+}
