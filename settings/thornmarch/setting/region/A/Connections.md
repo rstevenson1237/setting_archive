@@ -1,8 +1,8 @@
 # Connections of A Roadsend Keep
 
 ```kdl
-Way A.1 to="B.1" bearing="west" distance="0.25 miles" orientation="along the road"
-Way A.2 to="C.1" bearing="north" distance="0.5 miles" orientation="into the wood"
+Way A.1 to="B.1" orientation="west 0.25 miles, along the road"
+Way A.2 to="C.1" orientation="north 0.5 miles, into the wood"
 Way A.4 to="A.12" orientation="down a ladder" { Secret trigger="pull the third barrel" tell="scraped floor by casks" knows="Brother Anselm, Pell Orrin" fact="where the Black Altar's agents meet" }
 Way A.12 to="A.4" orientation="up a ladder"
 Way A.10 to="A.13" orientation="under the floor" { Secret trigger="turn the dais ring" tell="ring polished by hands" knows="the commander, his adjutant" fact="the sally tunnel to the wood" }

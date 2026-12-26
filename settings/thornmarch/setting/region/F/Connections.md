@@ -1,7 +1,7 @@
 # Connections of F Kobold Warren
 
 ```kdl
-Connection F.1 to="E.2" type="Open" bearing="east" distance="20 feet"
+Connection F.1 to="E.2" type="Open" orientation="east 20 feet"
 Connection F.1 to="F.2" type="Crude"
 Connection F.2 to="F.1" type="Crude"
 Connection F.2 to="F.3" type="Crude" { Hazard type="Pit" damage="Lethal" test="Constitution" tests=2 wound="Piercing" { Secret trigger="step on thin boards" tell="boards patched with mud" knows="Nib and the kobolds" } }

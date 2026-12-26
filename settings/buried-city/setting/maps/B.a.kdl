@@ -1,12 +1,16 @@
 // What Zamiun must do that no table says.
 map "B.a" {
   why "The one place on the way down where a party can eat, trade and be welcome, as long as it wears a mask. Everything faces the lake, so a light or a bare face is seen from every quay. What the party came for, the way down, is hidden at the abandoned end, away from the feasting."
-  place "B.2" kind="cut-rooms"
-  place "B.4" kind="hall"
-  place "B.6" kind="fungus"
-  place "B.7" kind="water, deep-water"
+  place "B.2" size="110x40" kind="cut-rooms"
+  place "B.4" size="100x50" kind="hall"
+  place "B.6" size="120x80" kind="fungus"
+  place "B.7" size="220x170" kind="water, deep-water"
   place "B.8" kind="quay" size="any"
-  place "B.10" side=below
+  place "B.10" size="15x15" side=below
+  place "B.1" size="40x25"
+  place "B.3" size="80x60"
+  place "B.5" size="70x50"
+  place "B.9" size="25x20"
   way "B.1" "B.8" by=street
   way "B.8" "B.7" by=street
   way "B.8" "B.6" by=street
