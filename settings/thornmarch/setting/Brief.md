@@ -97,8 +97,7 @@ setting {
 }
 
 region A rating=SAFE die=d8 locations=13 people=18 {
-  ground grass "a low rise cleared round the walls, the road arriving from the west and the wood's edge to the north-east"
-  outline "The keep: a hold at the road's end - the main gate on the road and a postern toward the wood, an inn and a tavern, a trader and a smith, a moneychanger, a market in the outer yard, the chapel of Law, the commander's hall and the barracks, and two places kept hidden: the cellar where the cult's two agents meet, and the commander's sally tunnel. A party outfits, hires and sells here, and hears the rumours."
+  outline "The keep: a hold at the road's end - the main gate on the road and a postern toward the wood, an inn and a tavern, a trader and a smith, a moneychanger, a market in the outer yard, the chapel of Law, the commander's hall and the barracks, and two places kept hidden: the cellar where the cult's two agents meet, and the commander's sally tunnel. A party outfits, hires and sells here, and hears the rumours. Its ground: a low rise cleared round the walls, the road arriving from the west and the wood's edge to the north-east."
   target Location.type Gate=2 Inn=2 Merchant=2 Bank=1 Market=1 Authority=3 Secret=2
   target Garrison of=Authority "67%"
   procedure "A game of chance at the tavern."
@@ -107,33 +106,25 @@ region A rating=SAFE die=d8 locations=13 people=18 {
 }
 
 region B rating=WILD die=d8 locations=5 {
-  ground grass "open grass and scrub either side of the road, a stream crossing it at the ford"
-  place A west "0.25-0.5 miles"
-  outline "The wagon road: the realm's road to the keep gate, open country where the fortnightly wagon is the only safe company - a toll post, a ford, the milestone where the last wagons were lost, a roadside shrine of Law. It leaves the map toward the realm, and meets the mere's causeway and the wood path."
+  outline "The wagon road: the realm's road to the keep gate, open country where the fortnightly wagon is the only safe company - a toll post, a ford, the milestone where the last wagons were lost, a roadside shrine of Law. It leaves the map toward the realm, and meets the mere's causeway and the wood path. Its ground: open grass and scrub either side of the road, a stream crossing it at the ford."
   target Location.type Landmark=4 Route=1
   procedure "Travelling with the fortnightly wagon."
 }
 
 region C rating=WILD die=d6 locations=7 {
-  ground forest "old wood rising north toward the hills"
-  place A north-east "0.25-0.75 miles"
-  outline "The Dark Wood: forest between the keep and the ravine; the forest trail from the postern to the ravine's mouth is three watches' walk. In it: the outlaws' camp, a hermit's clearing, a watchtower older than the keep, a ring of standing stones, and the outlaws' hidden cache."
+  outline "The Dark Wood: forest between the keep and the ravine; the forest trail from the postern to the ravine's mouth is three watches' walk. In it: the outlaws' camp, a hermit's clearing, a watchtower older than the keep, a ring of standing stones, and the outlaws' hidden cache. Its ground: old wood rising north toward the hills."
   target Location.type Landmark=5 Route=1 Hidden=1
   procedure "Forage and hunt in the wood."
 }
 
 region D rating=WILD die=d6 locations=5 {
-  ground marsh "open water, reed beds and sinking flats north of the road"
-  place B west "5 miles"
-  outline "The Black Mere: marsh beside the road, crossed by a causeway the lizard-folk allow and a pole-boat route they do not. In it: the lizard-folk's stilt village, a drowned shrine of the makers, a sinking flat, and a dry island hidden in the reeds. It joins the road and the wood."
+  outline "The Black Mere: marsh beside the road, crossed by a causeway the lizard-folk allow and a pole-boat route they do not. In it: the lizard-folk's stilt village, a drowned shrine of the makers, a sinking flat, and a dry island hidden in the reeds. It joins the road and the wood. Its ground: open water, reed beds and sinking flats north of the road."
   target Location.type Landmark=3 Route=1 Hidden=1
   procedure "Crossing by causeway or pole boat."
 }
 
 region E rating=WILD die=d6 locations=12 {
-  ground rock "a stream cut between steep rock walls, the hills above"
-  place C north "12 miles"
-  outline "The ravine: a stream cut through the hills, entered from the wood and climbing to its head. West wall from the mouth up: the kobold, goblin and orc caves. East wall from the mouth up: the hobgoblin and gnoll caves, then a dry fork holding the bugbear den. At the head: the maze in the cliff's foot and the stair up to the shrine. An owlbear's lair is on the east rim. Each mouth is a ledge a tribe watches. Goblins and orcs are neighbours and enemies; so are hobgoblins and gnolls."
+  outline "The ravine: a stream cut through the hills, entered from the wood and climbing to its head. West wall from the mouth up: the kobold, goblin and orc caves. East wall from the mouth up: the hobgoblin and gnoll caves, then a dry fork holding the bugbear den. At the head: the maze in the cliff's foot and the stair up to the shrine. An owlbear's lair is on the east rim. Each mouth is a ledge a tribe watches. Goblins and orcs are neighbours and enemies; so are hobgoblins and gnolls. Its ground: a stream cut between steep rock walls, the hills above."
   target Location.type Landmark=9 Route=1 Hidden=1 Secret=1
   procedure "Watching the cave mouths from the rim."
 }

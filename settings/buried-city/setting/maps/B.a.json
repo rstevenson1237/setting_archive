@@ -3,7 +3,7 @@
  "version": 1,
  "id": "B.a",
  "kind": "town",
- "approved": "2026-12-26",
+ "approved": "2026-12-26 23fdbda25aef",
  "name": "Zamiun",
  "scale": {"per":10,"unit":"feet"},
  "land": {"base":"solid","size":[74,73],"town":true},

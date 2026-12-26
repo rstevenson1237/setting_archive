@@ -3,7 +3,7 @@
  "version": 1,
  "id": "Sands",
  "kind": "terrain",
- "approved": "2026-12-26",
+ "approved": "2026-12-26 e8b25f0a2c38",
  "name": "The Buried City",
  "scale": {"per":25,"unit":"yards"},
  "land": {"base":"dunes","size":[48,48]},

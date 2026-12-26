@@ -1,14 +1,19 @@
 // What Roadsend Keep must do that no table says.
 map "A.a" {
   why "The party outfits, hires and sells here between trips to the ravine. Strangers are free of the outer yard and see the inner ward only through its gate. Two agents of the Black Altar work where every party must pass: one at the main gate's ledger, one in the chapel."
-  place "A.3" kind="inn"
-  place "A.4" kind="inn"
-  place "A.6" kind="forge"
-  place "A.9" kind="temple"
-  place "A.10" kind="hall, keep"
-  place "A.11" kind="barracks"
-  place "A.12" side=below
-  place "A.13" side=below
+  place "A.3" size="40x20" kind="inn"
+  place "A.4" size="30x20" kind="inn"
+  place "A.6" size="25x20" kind="forge"
+  place "A.9" size="40x20" kind="temple"
+  place "A.10" size="50x25" kind="hall, keep"
+  place "A.11" size="60x25" kind="barracks"
+  place "A.12" size="30x15" side=below
+  place "A.13" size="150x4" side=below
+  place "A.1" size="40x12"
+  place "A.2" size="4x8"
+  place "A.5" size="30x12"
+  place "A.7" size="15x12"
+  place "A.8" size="80x80"
   way "A.4" "A.12" by=down
   way "A.10" "A.13" by=down
   must gates=3
