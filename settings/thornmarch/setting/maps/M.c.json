@@ -1,0 +1,61 @@
+{
+ "format": "osr-map",
+ "version": 1,
+ "id": "M.c",
+ "kind": "dungeon",
+ "name": "The Crypts",
+ "scale": {"per":10,"unit":"feet"},
+ "look": {"paper":"#ffffff","rock":"#ffffff","floor":"#ffffff","wall":"#000000","grid":"#b5b5b5","ink":"#000000","hatch":"#000000","full":true,"fine":true,"thick":1.75},
+ "at": [-90,90,0],
+ "carried": true,
+ "drawing": [
+  {"id":"i0","t":"shape","form":"corridor","pts":[[6,1.98],[6,3.02],[5,3.02],[5,1.98]],"line":[[5.5,2],[5.5,3]],"w":1,"of":"M.6>M.7"},
+  {"id":"i1","t":"shape","form":"corridor","pts":[[6.98,7],[8.02,7],[8.02,8],[6.98,8]],"line":[[7,7.5],[8,7.5]],"w":1,"of":"M.7>M.8"},
+  {"id":"i2","t":"shape","form":"corridor","pts":[[5.02,7],[3.98,7],[3.98,6],[5.02,6]],"line":[[5,6.5],[4,6.5]],"w":1,"of":"M.7>M.9"},
+  {"id":"i3","t":"shape","form":"corridor","pts":[[3.98,13],[8.02,13],[8.02,14],[3.98,14]],"line":[[4,13.5],[8,13.5]],"w":1,"of":"M.13>M.8"},
+  {"id":"i4","t":"shape","form":"rect","pts":[[5,1],[9,1],[9,2],[5,2]],"of":"M.6"},
+  {"id":"i5","t":"shape","form":"rect","pts":[[5,3],[7,3],[7,9],[5,9]],"of":"M.7"},
+  {"id":"i6","t":"shape","form":"rect","pts":[[8,7],[10,7],[10,14],[8,14]],"of":"M.8"},
+  {"id":"i7","t":"shape","form":"round","pts":[[4,6.5],[3.993,6.647],[3.971,6.793],[3.935,6.935],[3.886,7.074],[3.823,7.207],[3.747,7.333],[3.66,7.452],[3.561,7.561],[3.452,7.66],[3.333,7.747],[3.207,7.823],[3.074,7.886],[2.935,7.935],[2.793,7.971],[2.647,7.993],[2.5,8],[2.353,7.993],[2.207,7.971],[2.065,7.935],[1.926,7.886],[1.793,7.823],[1.667,7.747],[1.548,7.66],[1.439,7.561],[1.34,7.452],[1.253,7.333],[1.177,7.207],[1.114,7.074],[1.065,6.935],[1.029,6.793],[1.007,6.647],[1,6.5],[1.007,6.353],[1.029,6.207],[1.065,6.065],[1.114,5.926],[1.177,5.793],[1.253,5.667],[1.34,5.548],[1.439,5.439],[1.548,5.34],[1.667,5.253],[1.793,5.177],[1.926,5.114],[2.065,5.065],[2.207,5.029],[2.353,5.007],[2.5,5],[2.647,5.007],[2.793,5.029],[2.935,5.065],[3.074,5.114],[3.207,5.177],[3.333,5.253],[3.452,5.34],[3.561,5.439],[3.66,5.548],[3.747,5.667],[3.823,5.793],[3.886,5.926],[3.935,6.065],[3.971,6.207],[3.993,6.353]],"of":"M.9"},
+  {"id":"i8","t":"shape","form":"rect","pts":[[2,13],[4,13],[4,15],[2,15]],"of":"M.13"},
+  {"id":"i9","t":"door","x":5.5,"y":2,"a":0,"kind":"arch","w":1},
+  {"id":"i10","t":"door","x":5.5,"y":3,"a":0,"kind":"arch","w":1},
+  {"id":"i11","t":"door","x":5,"y":6.5,"a":90,"kind":"door","w":1},
+  {"id":"i12","t":"door","x":4,"y":6.5,"a":90,"kind":"door","w":1},
+  {"id":"i13","t":"door","x":4,"y":13.5,"a":90,"kind":"door","w":1},
+  {"id":"i14","t":"door","x":8,"y":13.5,"a":90,"kind":"secret","w":1},
+  {"id":"i15","t":"symbol","kind":"coffin","x":1.6,"y":6.5,"a":0,"s":0.6},
+  {"id":"i16","t":"symbol","kind":"coffin","x":1.6,"y":7.4,"a":0,"s":0.6},
+  {"id":"i17","t":"symbol","kind":"bones","x":6.68,"y":8.04,"a":0,"s":0.6},
+  {"id":"i18","t":"symbol","kind":"chest","x":9.68,"y":8.12,"a":0,"s":0.6},
+  {"id":"i19","t":"symbol","kind":"stairs-up","x":7,"y":1.303,"a":0,"s":0.7,"to":"M.2"},
+  {"id":"i20","t":"symbol","kind":"stairs-up","x":2.5,"y":5.45,"a":0,"s":0.7,"to":"M.10"},
+  {"id":"i21","t":"symbol","kind":"stairs-down","x":3,"y":13.45,"a":0,"s":0.7,"to":"L.5"},
+  {"id":"i22","t":"key","n":"M.6","name":"The Crypt Stair","x":7,"y":1.5,"high":8},
+  {"id":"i23","t":"key","n":"M.7","name":"The Ossuary","x":6,"y":6,"high":12},
+  {"id":"i24","t":"key","n":"M.8","name":"The Makers' Niches","x":9,"y":10.5,"high":10},
+  {"id":"i25","t":"key","n":"M.9","name":"The Priests' Tomb","x":2.5,"y":6.5,"high":14},
+  {"id":"i26","t":"key","n":"M.13","name":"The Passage Landing","x":3,"y":14,"high":8}
+ ],
+ "places": [
+  {"code":"M.6","name":"The Crypt Stair","at":[7,1.5],"box":[5,1,9,2],"outline":[[[9,2],[5,2],[5,1],[9,1]]],"says":["Room, 40 feet east to west and 10 feet north to south, 8 feet high.","Archway in the south wall, 5 feet from its west end, to a passage to M.7 (10 feet).","Stairs up against the middle of the north wall, to M.2."]},
+  {"code":"M.7","name":"The Ossuary","at":[6,6],"box":[5,3,7,9],"outline":[[[7,9],[5,9],[5,3],[7,3]]],"says":["Room, 20 feet east to west and 60 feet north to south, 12 feet high.","Archway in the north wall, 5 feet from its west end, to a passage to M.6 (10 feet).","Opening in the east wall, 15 feet from its south end, 10 feet wide, to a passage to M.8 (10 feet).","Door in the west wall, 25 feet from its south end, to a passage to M.9 (10 feet).","Bones in the south-east corner.","From the door in the west wall, 25 feet from its south end: sees into M.8."]},
+  {"code":"M.8","name":"The Makers' Niches","at":[9,10.5],"box":[8,7,10,14],"outline":[[[10,14],[8,14],[8,7],[10,7]]],"says":["Room, 20 feet east to west and 70 feet north to south, 10 feet high.","Opening in the west wall, 5 feet from its north end, 10 feet wide, to a passage to M.7 (10 feet).","Secret door in the west wall, 5 feet from its south end, to a passage to M.13 (40 feet).","Chest in the north-east corner."]},
+  {"code":"M.9","name":"The Priests' Tomb","at":[2.5,6.5],"box":[1,5,4,8],"outline":[[[2.647,5.007],[2.793,5.029],[2.935,5.065],[3.074,5.114],[3.207,5.177],[3.333,5.253],[3.452,5.34],[3.561,5.439],[3.66,5.548],[3.747,5.667],[3.823,5.793],[3.886,5.926],[3.935,6.065],[3.971,6.207],[3.993,6.353],[4,6.5],[3.993,6.647],[3.971,6.793],[3.935,6.935],[3.886,7.074],[3.823,7.207],[3.747,7.333],[3.66,7.452],[3.561,7.561],[3.452,7.66],[3.333,7.747],[3.207,7.823],[3.074,7.886],[2.935,7.935],[2.793,7.971],[2.647,7.993],[2.5,8],[2.353,7.993],[2.207,7.971],[2.065,7.935],[1.926,7.886],[1.793,7.823],[1.667,7.747],[1.548,7.66],[1.439,7.561],[1.34,7.452],[1.253,7.333],[1.177,7.207],[1.114,7.074],[1.065,6.935],[1.029,6.793],[1.007,6.647],[1,6.5],[1.007,6.353],[1.029,6.207],[1.065,6.065],[1.114,5.926],[1.177,5.793],[1.253,5.667],[1.34,5.548],[1.439,5.439],[1.548,5.34],[1.667,5.253],[1.793,5.177],[1.926,5.114],[2.065,5.065],[2.207,5.029],[2.353,5.007],[2.5,5]]],"says":["Round room, 30 feet across, 14 feet high.","Door in the wall to the east, to a passage to M.7 (10 feet).","Coffin against the wall to the west.","Coffin against the wall to the south-west.","Stairs up against the wall to the north, to M.10."]},
+  {"code":"M.13","name":"The Passage Landing","at":[3,14],"box":[2,13,4,15],"outline":[[[4,15],[2,15],[2,13],[4,13]]],"says":["Room, 20 feet across, 8 feet high.","Door in the east wall, 5 feet from its north end, to a passage to M.8 (40 feet).","Stairs down in the north-west corner, to L.5."]}
+ ],
+ "ways": [
+  {"a":"M.6","b":"M.7","doors":["arch","arch"],"between":[],"long":10,"wide":10,"line":[[5.5,2],[5.5,3]],"says":"Passage, 10 feet wide, 10 feet long, of built stone. Runs south 10 feet. Archway at its start, archway at its end."},
+  {"a":"M.7","b":"M.8","doors":[null,null],"between":[],"long":10,"wide":10,"line":[[7,7.5],[8,7.5]],"says":"Passage, 10 feet wide, 10 feet long, of built stone. Runs east 10 feet. Opening at its start, opening at its end."},
+  {"a":"M.7","b":"M.9","doors":["door","door"],"between":[],"long":10,"wide":10,"line":[[5,6.5],[4,6.5]],"says":"Passage, 10 feet wide, 10 feet long, of built stone. Runs west 10 feet. Door at its start, door at its end."},
+  {"a":"M.8","b":"M.13","doors":["secret","door"],"between":[],"long":40,"wide":10,"line":[[8,13.5],[4,13.5]],"says":"Passage, 10 feet wide, 40 feet long, of built stone. Runs west 40 feet. Secret door at its start, door at its end."}
+ ],
+ "exits": [
+  {"from":"M.6","kind":"stairs-up","to":"M.2","at":[7,1.303]},
+  {"from":"M.9","kind":"stairs-up","to":"M.10","at":[2.5,5.45]},
+  {"from":"M.13","kind":"stairs-down","to":"L.5","at":[3,13.45]}
+ ],
+ "loops": 0,
+ "faults": [],
+ "answers": []
+}
