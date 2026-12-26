@@ -8,4 +8,3 @@ Sheets of Thornmarch
 | Frontier D | Frontier | D | 64,121 |
 | Frontier E | Frontier | E | 113,12 |
 | Ravine E | Ravine | E | 11,46 |
-| Keep A | Keep | A | 9,27 |

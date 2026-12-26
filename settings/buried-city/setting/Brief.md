@@ -91,7 +91,6 @@ setting {
 }
 
 region A rating=WILD die=d6 locations=9 {
-  design footprint="2000 feet"
   ground sand "dunes, drifted streets and rooftops half-buried in sand, a storm wall overhead"
   outline "The lost city: a sand-buried ruin with the pyramid's tip standing from its centre, three wind-swept statues carved on top. A party's first shelter is here - a roofed house, a cistern, a collapsed market, a barracks wall, a temple colonnade, a dry canal - and the first tomb robbers' scouts working the rubble. It holds the first food and water a party can find, and the only ground where a party can build its own place of respite. One way in to the pyramid, the tip's door at the foot of the statues."
   target Location.type Landmark=7 Ruin=6 Lair=1 Hidden=1 Route=1
@@ -100,8 +99,6 @@ region A rating=WILD die=d6 locations=9 {
 }
 
 region B rating=WILD die=d8 locations=10 {
-  design footprint="1000 feet"
-  ground rock "a cavern floor of rock and fungus gardens, with a still lake at the city's heart, a ceiling lit by glowing growths"
   outline "The subterranean city: a cavern built round a still lake, where the cynidiceans' descendants live in a waking dream - masked as animals, feasting, reveling and eating the fungus they grow. It lies beside the pyramid and below level 5, and a party reaches it by a long sloping tunnel from that level. Quarters, a market of drugs, the fungus gardens, a lake shore and a revel house make a city; the way back up the path and the stair down to level 6 are the party's two exits."
   target Location.type Landmark=7 Ruin=1 Natural=2 Lair=4 Hidden=1 Secret=1 Route=1
   procedure "Trading for the fungus and its drugs."
@@ -110,20 +107,17 @@ region B rating=WILD die=d8 locations=10 {
 
 region C rating=DANGEROUS die=d12 locations=6 {
   outline "Pyramid level 1: a tightly packed complex of small rooms round one tiled hall, laden with puzzles, nuisance traps, one room that is itself a trap, and clues to the pyramid's story. Three ways down, each hidden and each trapped - a trapped floor, a mural stair, a statue's plinth - and each comes out in a different area of level 2. The complex is the pyramid's first lesson."
-  design fill="35-55%" footprint="100 feet"
   target Location.type High=1 Medium=3 Low=2
   target Reward.contents Keys=1 Lore=1
 }
 
 region D rating=DANGEROUS die=d10 locations=12 {
   outline "Pyramid level 2: the history of the cynidiceans told in murals, carvings and the rooms between them, in four areas joined by winding passages, each with its own challenge: the tomb robbers' halls, where they have moved in; the founders' halls and their naming puzzle; the scraped halls and their dead; and the gallery of the fall, locked and guarded, over the way down. Each of level 1's three ways down comes out in a different area, and scouts of the three branches below walk them all. Nuisance traps line the passages and two rooms are traps in themselves."
-  design fill="25-40%" footprint="140 feet"
   target Location.type High=2 Medium=6 Low=4
   target Reward.contents Lore=2
 }
 
 region E rating=DANGEROUS die=d10 locations=15 {
-  design fill="25-45%" footprint="180 feet"
   outline "Pyramid level 3: a turning hall, a round section of passage that always joins two of its eight passages on opposite sides; runes shown in pairs inside it turn it to the pair pressed, and the arch of each passage shows its own rune. The eight passages lead to a complex of rooms for each of the three branches of the cynidiceans - the Royal Guard, the Priesthood and the Scholars - a trapped corridor to the level below, a short room from the level above, a long decayed store, a secret room joining the store to the hall with treasure in it, and a lair. By a party's actions one branch may offer an alliance or membership."
   target Location.type High=3 Medium=7 Low=5
   target Reward.contents Keys=1 Lore=1
@@ -132,49 +126,42 @@ region E rating=DANGEROUS die=d10 locations=15 {
 
 region F rating=DANGEROUS die=d8 locations=20 {
   outline "Pyramid level 4: the former living quarters, with strange cynidicean encounters, lairs of stronger monsters that came down from the sand, hints of the evil below, and the tomb robbers' deepest camp."
-  design fill="25-40%" footprint="220 feet"
   target Location.type High=4 Medium=10 Low=6
   target Reward.contents Hoards=1 Lore=2
 }
 
 region G rating=DANGEROUS die=d8 locations=29 {
   outline "Pyramid level 5: the funerary level, with the last king and queen interred, a false tomb beside them, the areas of the former clergy, and in its southern half a great chapel whose mystical effects a party can set off. The largest level. A great hall once led down to the subterranean city; its doors are blocked shut, and a secret door beside it is now the way those coming up from the city take."
-  design fill="25-45%" pad="0 feet" footprint="240 feet"
   target Location.type High=6 Medium=14 Low=9
   target Reward.contents Hoards=1 Keys=2 "Unique Treasures"=1 Lore=2
 }
 
 region H rating=DANGEROUS die=d6 locations=20 {
   outline "Pyramid level 6: the first level of the descent, laid out in the shape of level 4 and given to the demon's cult and its sacrifices. The way up is behind a party."
-  design fill="25-45%" pad="0 feet" footprint="210 feet"
   target Location.type High=4 Medium=9 Low=7
   target Reward.contents Hoards=1 Lore=1
 }
 
 region I rating=DANGEROUS die=d6 locations=14 {
   outline "Pyramid level 7: a smaller level of altars and cells where the cult's chosen are made and unmade."
-  design fill="25-45%" pad="0 feet" footprint="160 feet"
   target Location.type High=2 Medium=8 Low=4
   target Reward.contents Keys=1 Lore=1
 }
 
 region J rating=DANGEROUS die=d6 locations=9 {
   outline "Pyramid level 8: the lieutenants' halls, a short level of powerful servants who keep the way down."
-  design fill="25-45%" pad="0 feet" footprint="150 feet"
   target Location.type High=3 Medium=4 Low=2
   target Reward.contents Hoards=1 Keys=1 "Unique Treasures"=1
 }
 
 region K rating=DANGEROUS die=d4 locations=8 {
   outline "Pyramid level 9: the antechamber of the demon, where the corruption is thick enough to cost Sanity."
-  design fill="25-45%" pad="0 feet" footprint="140 feet"
   target Location.type High=3 Medium=3 Low=2
   target Reward.contents Lore=1
 }
 
 region L rating=DANGEROUS die=d4 locations=6 {
   outline "Pyramid level 10: the demon's chamber, a single hall where the corrupting entity feeds, and the end of the descent. Its demon is a Named Creature."
-  design fill="25-45%" pad="0 feet" footprint="120 feet"
   target Location.type High=2 Medium=2 Low=2
   target Reward.contents "Unique Treasures"=1 "Magical Tomes"=1
 }
