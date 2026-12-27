@@ -53,6 +53,16 @@ dangerous {
 
 // -- This setting --------------------------------------------------------------
 
+genre {
+  reference "1981 Basic/Expert Dungeons & Dragons, and its introductory module Keep on the Borderlands: one fortified outpost of the civilized realm at the edge of the wilderness, set against the forces of Chaos gathering in the caves and ruins beyond it. Play goes out from a safe base into wilderness and dungeon, and comes back with what it can carry."
+  lethality "High at the start and easing with experience: a first-level character falls to one or two blows, poison is save or die, and a party that does not know when to retreat does not come back. Death is permanent at any level a party begins at."
+  magic "Present but scarce at the level play begins. A few characters cast, each holding a spell or two a day that is gone once spoken until they rest. Magic items are found, never bought; most finds are a potion, a scroll or a weapon a little better than it should be, and anything greater is rare and remembered."
+  society "One fortified settlement at the frontier, whole and in repair, and a road back to the realm; beyond it wilderness holding hermits, raiders, lairs and the ruined works, tombs and holds of whoever held this land before, now occupied by Chaos. The realm's writ holds inside the keep's walls and along the road, and nowhere past them; the keep's commander governs what can be seen from its towers. The sides are Law, the keep and its realm; Chaos, the humanoid tribes, the evil priests and what they serve; and Neutrality, most beasts and anyone who looks after themselves. Each is also a spoken tongue: a stranger's side is read from the words they know, the company they keep and what they do on meeting, never from a label."
+  characters "Adventurers of the seven classes - fighter, cleric, magic-user, thief, dwarf, elf, halfling - newly arrived at the keep with little money, come to make a fortune in the caves. Nobody sent them; the keep tolerates them, trades with them and buys what they bring back, and will not march out to rescue them."
+  reward "Treasure, and carrying it home: gold brought back to safety is what makes a character more than they were, so every find is weighed against what getting it out costs. Magic items are the rarer prize."
+  naming "Plain and descriptive, in the common tongue, for nearly everything a party meets: the keep, the caves, the raiders' camp. Coined names, drawn from the tongues in setting/Language.md, belong to the old - ruins, tombs, what the builders called their works - and to the non-human, what a tribe calls itself."
+}
+
 setting {
   test "Keep on the Borderlands in play, not in text, built fresh by the framework and transcribed from nothing: a party outfits at a safe keep, walks half a day to a ravine of lairs, picks which to try, retreats to heal and sell, and comes back. The lairs hate one another and can be played against one another, and all of them pay a shrine at the ravine's head. Every location type, procedure kind and registry the framework has is used at least once."
   outline "One frontier, crossed in a day: a keep at the end of the road from the realm; between it and the hills a wood, a mere and the road itself; in the hills a ravine whose walls hold six tribes' lairs and a maze, and above the maze a shrine."
