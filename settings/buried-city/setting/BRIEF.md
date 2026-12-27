@@ -1,6 +1,6 @@
 # Brief
 
-This setting's design requests. `templates/setting/Brief.md` says what each line holds and takes.
+This setting's design requests. `templates/setting/BRIEF.md` says what each line holds and takes.
 
 ```kdl
 // -- Framework levers ----------------------------------------------------------
@@ -55,6 +55,16 @@ dangerous {
 }
 
 // -- This setting --------------------------------------------------------------
+
+genre {
+  reference "1981 Basic/Expert Dungeons & Dragons, and its module The Lost City: a city buried in the desert, a stepped pyramid at its centre, and beneath it a dungeon whose levels widen, then narrow toward the evil that ruined its builders. Play goes down from a sandstorm's shelter, with no base to return to that a party has not made."
+  lethality "High at the start and easing with experience: a first-level character falls to one or two blows, poison is save or die, and thirst, hunger and exposure kill as surely as any monster. Death is permanent at any level a party begins at."
+  magic "Present but scarce at the level play begins. A few characters cast, each holding a spell or two a day that is gone once spoken until they rest. Magic items are found, never bought; most finds are a potion, a scroll or a weapon a little better than it should be, and anything greater is rare and remembered. The lake city's fungi are the one thing sold that works like magic."
+  society "Scarce above, crowded below: the ruins empty, the pyramid's branches, cult and monsters packed into its levels, and a whole city of dreamers round an underground lake. Nowhere is empty and nowhere is safe. No road, realm or law reaches it; what order exists each branch holds over its own halls. What the city built is drowned and worn, and what is whole was made to be unreachable. No side is good, and only the demon's cult is plainly evil. A stranger's side is read from the tongue they speak, the company they keep and what they do on meeting, never from a label."
+  characters "Adventurers of the seven classes - fighter, cleric, magic-user, thief, dwarf, elf, halfling - strangers to each other and the place, caught by a sandstorm with what they carry and no way they know back out. Nobody sent them and nobody will come for them. Food, water and shelter come first."
+  reward "Treasure, and surviving to use it: what a party takes from the pyramid matters only if it also holds water, food and a place to rest. Allies and standing with the factions are worth as much as gold, and magic items are the rarer prize."
+  naming "Plain and descriptive, in the common tongue, for what the party names: the buried house, the dry cistern, the robbers' camp. Coined names, drawn from the tongues in setting/Language.md, belong to the old - the pyramid, its levels, its kings and priests - and to the non-human, what a creature calls itself."
+}
 
 setting {
   test walks=3 "The Lost City in play, not in text, built fresh by the framework and transcribed from nothing: a party caught in a sandstorm takes cover in a buried ruin, survives its first days on what it can find, and goes down through a pyramid that gets larger for five levels, passes factions to bargain with, and reaches a lake city of dreamers, then goes deeper still, narrowing, toward the thing that corrupted a people. Every location type, procedure kind and registry the framework has is used at least once."
