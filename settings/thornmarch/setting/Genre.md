@@ -39,6 +39,3 @@ The answers to the genre questions in `templates/setting/Genre.md`, one per ques
   meets: the keep, the caves, the raiders' camp. Coined names, drawn from the tongues
   seeded in `setting/Language.md`, belong to the old - ruins, tombs, what the builders
   called their works - and to the non-human, what a tribe calls itself.
-
-`STYLE.md` carries the tests every line at every level must pass; it outranks this
-file and every template.
