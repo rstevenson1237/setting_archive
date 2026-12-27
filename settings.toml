@@ -12,7 +12,6 @@ slug = "serpent-crown"
 title = "The Isle of the Serpent Crown"
 tagline = "A jungle island where a sleeping god is fed in a stepped pyramid, and the ship home will not wait"
 builder = "main"
-content = "main"
 
 [[setting]]
 slug = "buried-city"
